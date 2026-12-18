@@ -1,0 +1,10 @@
+{
+  "postId": "4048",
+  "id": "tap-1",
+  "title": "Tập 1",
+  "error": "Drive chưa cho tải Tập 1",
+  "at": "2026-12-16T17:04:08.856Z",
+  "resolved": true,
+  "resolvedAt": "2026-12-16T18:58:42.220Z",
+  "resolution": "Đã tải đủ file, nhập DB; xem download-manifest.json"
+}

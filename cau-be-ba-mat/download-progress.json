@@ -1,0 +1,330 @@
+{
+  "seriesId": "truyentuoitho-4048",
+  "title": "Cậu bé ba mắt",
+  "sourceUrl": "https://truyentuoitho.com/manga/cau-be-ba-mat/",
+  "complete": true,
+  "chapterCount": 10,
+  "expectedChapters": 10,
+  "dbChapterCount": 10,
+  "pageCount": 3008,
+  "totalBytes": 930459149,
+  "pdfBytes": 931470915,
+  "chapters": [
+    {
+      "id": "tap-1",
+      "title": "Tập 1",
+      "pageCount": 327,
+      "totalBytes": 99495597,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-4048-tap-1",
+          "revision": 1,
+          "title": "Tập 1",
+          "numberLabel": "1",
+          "sortKey": 1,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 327,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [
+              "Chương có 77 độ rộng khác nhau; kiểm tra trang lẫn từ nguồn khác."
+            ],
+            "pageCount": 327,
+            "totalBytes": 99495597
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 99605643,
+        "sha256": "f6e3f07cbcd4aa4818e7c232f07a1480d97f438b7cced96cf21ef603bf388021"
+      }
+    },
+    {
+      "id": "tap-2",
+      "title": "Tập 2",
+      "pageCount": 271,
+      "totalBytes": 80623220,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-4048-tap-2",
+          "revision": 1,
+          "title": "Tập 2",
+          "numberLabel": "2",
+          "sortKey": 2,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 271,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [
+              "Chương có 75 độ rộng khác nhau; kiểm tra trang lẫn từ nguồn khác."
+            ],
+            "pageCount": 271,
+            "totalBytes": 80623220
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 80714407,
+        "sha256": "aced9550c6e675938e348de8ae1439d08228709ef10a4a3c81d4a1dab336b18c"
+      }
+    },
+    {
+      "id": "tap-3",
+      "title": "Tập 3",
+      "pageCount": 306,
+      "totalBytes": 95435217,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-4048-tap-3",
+          "revision": 1,
+          "title": "Tập 3",
+          "numberLabel": "3",
+          "sortKey": 3,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 306,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [
+              "Chương có 61 độ rộng khác nhau; kiểm tra trang lẫn từ nguồn khác."
+            ],
+            "pageCount": 306,
+            "totalBytes": 95435217
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 95538246,
+        "sha256": "a0d8490abf510030a41c41e25ee740ebfb7eeedfe1959eb54efb9cec053257ac"
+      }
+    },
+    {
+      "id": "tap-4",
+      "title": "Tập 4",
+      "pageCount": 323,
+      "totalBytes": 99615264,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-4048-tap-4",
+          "revision": 1,
+          "title": "Tập 4",
+          "numberLabel": "4",
+          "sortKey": 4,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 323,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [
+              "Chương có 61 độ rộng khác nhau; kiểm tra trang lẫn từ nguồn khác."
+            ],
+            "pageCount": 323,
+            "totalBytes": 99615264
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 99723688,
+        "sha256": "799d36d11ccd343389331984b94678b7440b046103fe0d76e4ac55274e85ad80"
+      }
+    },
+    {
+      "id": "tap-5",
+      "title": "Tập 5",
+      "pageCount": 290,
+      "totalBytes": 89183551,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-4048-tap-5",
+          "revision": 1,
+          "title": "Tập 5",
+          "numberLabel": "5",
+          "sortKey": 5,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 290,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [
+              "Chương có 58 độ rộng khác nhau; kiểm tra trang lẫn từ nguồn khác."
+            ],
+            "pageCount": 290,
+            "totalBytes": 89183551
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 89280997,
+        "sha256": "e3078342586d616cfc56626a8dd567b0b1b9aa8be16bcd9ccf2e821bd62df8c1"
+      }
+    },
+    {
+      "id": "tap-6",
+      "title": "Tập 6",
+      "pageCount": 301,
+      "totalBytes": 96260040,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-4048-tap-6",
+          "revision": 1,
+          "title": "Tập 6",
+          "numberLabel": "6",
+          "sortKey": 6,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 301,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [
+              "Chương có 59 độ rộng khác nhau; kiểm tra trang lẫn từ nguồn khác."
+            ],
+            "pageCount": 301,
+            "totalBytes": 96260040
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 96361175,
+        "sha256": "756d0e6c019d419f5ebe61e0f6c942d18ed6e733cbcde0f35f7f632a98a831f5"
+      }
+    },
+    {
+      "id": "tap-7",
+      "title": "Tập 7",
+      "pageCount": 300,
+      "totalBytes": 92359189,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-4048-tap-7",
+          "revision": 1,
+          "title": "Tập 7",
+          "numberLabel": "7",
+          "sortKey": 7,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 300,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [
+              "Chương có 56 độ rộng khác nhau; kiểm tra trang lẫn từ nguồn khác."
+            ],
+            "pageCount": 300,
+            "totalBytes": 92359189
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 92460232,
+        "sha256": "eb314835cde26dfcff97ae306ae0a912e52ac6530519194255ca90ebabbfebfe"
+      }
+    },
+    {
+      "id": "tap-8",
+      "title": "Tập 8",
+      "pageCount": 324,
+      "totalBytes": 99255884,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-4048-tap-8",
+          "revision": 1,
+          "title": "Tập 8",
+          "numberLabel": "8",
+          "sortKey": 8,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 324,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [
+              "Chương có 62 độ rộng khác nhau; kiểm tra trang lẫn từ nguồn khác."
+            ],
+            "pageCount": 324,
+            "totalBytes": 99255884
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 99364809,
+        "sha256": "75017265be2b7955bb7372d038e83401f36f0ed570bbfe027e05cbe2fd11999d"
+      }
+    },
+    {
+      "id": "tap-9",
+      "title": "Tập 9",
+      "pageCount": 281,
+      "totalBytes": 87481911,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-4048-tap-9",
+          "revision": 1,
+          "title": "Tập 9",
+          "numberLabel": "9",
+          "sortKey": 9,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 281,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [
+              "Chương có 67 độ rộng khác nhau; kiểm tra trang lẫn từ nguồn khác."
+            ],
+            "pageCount": 281,
+            "totalBytes": 87481911
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 87576510,
+        "sha256": "dbb81658018be5378e1613c763b290d7bed82e5ecc30e1198942587bf99345a4"
+      }
+    },
+    {
+      "id": "tap-10",
+      "title": "Tập 10",
+      "pageCount": 285,
+      "totalBytes": 90749276,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-4048-tap-10",
+          "revision": 1,
+          "title": "Tập 10",
+          "numberLabel": "10",
+          "sortKey": 10,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 285,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [
+              "Chương có 69 độ rộng khác nhau; kiểm tra trang lẫn từ nguồn khác."
+            ],
+            "pageCount": 285,
+            "totalBytes": 90749276
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 90845208,
+        "sha256": "6d97aa40baf9b5b859a4b65ada9204063de35b3c91197148fdc25842e736357d"
+      }
+    }
+  ],
+  "updatedAt": "2026-12-16T17:13:27.187Z",
+  "allAvailableDownloaded": true,
+  "metadataChapterCount": 10,
+  "blockedChapterCount": 0,
+  "blockedChapters": [],
+  "finalizedAt": "2026-12-16T18:58:42.659Z"
+}
