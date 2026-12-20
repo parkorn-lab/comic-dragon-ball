@@ -1,7 +1,8 @@
 # Comic Vuuf · Kho truyện tĩnh
 
 Trang dùng phong cách của Comic Vuuf: tím, vàng chanh, nền kem và viền truyện tranh.
-Danh mục lấy trực tiếp từ `series.json`, `chapter.json` và ảnh trong các thư mục tập.
+Danh mục lấy trực tiếp từ `catalog.json` (hoặc `series.json`), `chapter.json`
+tùy chọn và ảnh trong các thư mục tập.
 Không cần cơ sở dữ liệu, Next.js, dependency JavaScript hoặc cài package.
 
 ## Đưa lên GitHub Pages
@@ -19,6 +20,30 @@ Không cần cơ sở dữ liệu, Next.js, dependency JavaScript hoặc cài pa
 Workflow không yêu cầu PAT hoặc secret riêng; dùng quyền Pages của `GITHUB_TOKEN`.
 Nếu đổi nhánh chính, sửa `on.push.branches` trong `.github/workflows/pages.yml`.
 Không push thư mục `dist/`; Actions tạo lại từ nội dung repo mỗi lần triển khai.
+
+## Khi build báo không có bộ truyện
+
+Mỗi thư mục truyện cần `catalog.json` hoặc `series.json` và ít nhất một thư mục
+tập chứa ảnh. Không cần đổi tên catalog đã tải về hoặc tạo metadata trùng lặp:
+
+```text
+7-vien-ngoc-rong-1996/
+  catalog.json
+  cover.webp
+  tap-1/
+    001.webp
+    002.webp
+```
+
+Nếu có cả hai file, `series.json` được ưu tiên. Các mục `chapters` trong catalog
+khớp thư mục bằng `id`; build lấy `title` và `sortKey` để giữ thứ tự tập/phần,
+kể cả 1.1, 1.2. `chapter.json` trong thư mục tập có thể ghi đè tên và `number`.
+Chỉ tập có ảnh trên đĩa được đưa vào trang, không dùng danh sách catalog để giả
+định tập đã tải xong. Thể loại hỗ trợ cả chuỗi và object có trường `name`.
+
+Repo cũng phải có đủ bốn file trong `site/` và `tests/site.test.mjs`. Chỉ chép
+`scripts/` và workflow sẽ thiếu giao diện cho bước build tiếp theo. Đưa các file
+này vào cùng commit sửa build trước khi chạy lại Actions.
 
 ## Khi Actions xanh nhưng trang gốc báo 404
 

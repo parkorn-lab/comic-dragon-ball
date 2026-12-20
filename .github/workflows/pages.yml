@@ -24,7 +24,7 @@ jobs:
         with:
           node-version: '24'
       - name: Kiểm tra bộ tạo trang
-        run: node --test tests/*.test.mjs
+        run: node --test tests/site.test.mjs
       - name: Build từ nội dung trong repo
         run: node scripts/build.mjs
         env:
