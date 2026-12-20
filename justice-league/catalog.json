@@ -1,0 +1,482 @@
+{
+  "url": "https://truyenqq.com.vn/justice-league",
+  "canonical": "https://truyenqq.com.vn/justice-league",
+  "title": "Justice League",
+  "sourceRef": "8912",
+  "slug": "justice-league",
+  "author": "Geoff Johns",
+  "description": "Justice League quy tụ Superman, Batman, Wonder Woman và các siêu anh hùng để bảo vệ thế giới trước tội phạm cùng những mối đe dọa ngoài Trái Đất.",
+  "sourceDescription": "Cùng chứng kiến sự hình thành và phát triển của Justice League - Liên Minh Công Lý! Là tập hợp của các siêu anh hùng vĩ đại nhất thế giới: Superman, Batman, Wonder Woman,... Justice League là phòng tuyến quan trọng trong việc bảo vệ thế giới khỏi các siêu tội phạm, các quái vật từ ngoài vũ trụ hay chiều không gian khác...",
+  "lines": [
+    {
+      "label": "Tác giả:",
+      "text": "Đang Cập Nhật"
+    },
+    {
+      "label": "Trạng thái:",
+      "text": "Đang ra"
+    },
+    {
+      "label": "Lượt view:",
+      "text": "7.677"
+    },
+    {
+      "label": "Thể loại:",
+      "text": "Action , Adventure , Supernatural , Comic"
+    },
+    {
+      "label": "Cập nhật cuối:",
+      "text": "07/04/2025"
+    },
+    {
+      "label": "Đánh giá:",
+      "text": ""
+    }
+  ],
+  "genres": [
+    {
+      "name": "Action",
+      "slug": "action"
+    },
+    {
+      "name": "Adventure",
+      "slug": "adventure"
+    },
+    {
+      "name": "Supernatural",
+      "slug": "supernatural"
+    },
+    {
+      "name": "Comic",
+      "slug": "comic"
+    }
+  ],
+  "cover": "https://truyenqq.com.vn/media/book/justice-league-Gm0r.jpg",
+  "chapters": [
+    {
+      "id": "chapter-1",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-1",
+      "title": "Chapter 1",
+      "numberLabel": "1",
+      "sortKey": 1.0
+    },
+    {
+      "id": "chapter-2",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-2",
+      "title": "Chapter 2",
+      "numberLabel": "2",
+      "sortKey": 2.0
+    },
+    {
+      "id": "chapter-3",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-3",
+      "title": "Chapter 3",
+      "numberLabel": "3",
+      "sortKey": 3.0
+    },
+    {
+      "id": "chapter-4",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-4",
+      "title": "Chapter 4",
+      "numberLabel": "4",
+      "sortKey": 4.0
+    },
+    {
+      "id": "chapter-5",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-5",
+      "title": "Chapter 5",
+      "numberLabel": "5",
+      "sortKey": 5.0
+    },
+    {
+      "id": "chapter-6",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-6",
+      "title": "Chapter 6",
+      "numberLabel": "6",
+      "sortKey": 6.0
+    },
+    {
+      "id": "chapter-7",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-7",
+      "title": "Chapter 7",
+      "numberLabel": "7",
+      "sortKey": 7.0
+    },
+    {
+      "id": "chapter-8",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-8",
+      "title": "Chapter 8",
+      "numberLabel": "8",
+      "sortKey": 8.0
+    },
+    {
+      "id": "chapter-9",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-9",
+      "title": "Chapter 9",
+      "numberLabel": "9",
+      "sortKey": 9.0
+    },
+    {
+      "id": "chapter-10",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-10",
+      "title": "Chapter 10",
+      "numberLabel": "10",
+      "sortKey": 10.0
+    },
+    {
+      "id": "chapter-11",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-11",
+      "title": "Chapter 11",
+      "numberLabel": "11",
+      "sortKey": 11.0
+    },
+    {
+      "id": "chapter-12",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-12",
+      "title": "Chapter 12",
+      "numberLabel": "12",
+      "sortKey": 12.0
+    },
+    {
+      "id": "chapter-13",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-13",
+      "title": "Chapter 13",
+      "numberLabel": "13",
+      "sortKey": 13.0
+    },
+    {
+      "id": "chapter-14",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-14",
+      "title": "Chapter 14",
+      "numberLabel": "14",
+      "sortKey": 14.0
+    },
+    {
+      "id": "chapter-15",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-15",
+      "title": "Chapter 15",
+      "numberLabel": "15",
+      "sortKey": 15.0
+    },
+    {
+      "id": "chapter-15-1",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-15-1",
+      "title": "Chapter 15.1",
+      "numberLabel": "15.1",
+      "sortKey": 15.1
+    },
+    {
+      "id": "chapter-16",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-16",
+      "title": "Chapter 16",
+      "numberLabel": "16",
+      "sortKey": 16.0
+    },
+    {
+      "id": "chapter-16-1",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-16-1",
+      "title": "Chapter 16.1",
+      "numberLabel": "16.1",
+      "sortKey": 16.1
+    },
+    {
+      "id": "chapter-17",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-17",
+      "title": "Chapter 17",
+      "numberLabel": "17",
+      "sortKey": 17.0
+    },
+    {
+      "id": "chapter-18",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-18",
+      "title": "Chapter 18",
+      "numberLabel": "18",
+      "sortKey": 18.0
+    },
+    {
+      "id": "chapter-19",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-19",
+      "title": "Chapter 19",
+      "numberLabel": "19",
+      "sortKey": 19.0
+    },
+    {
+      "id": "chapter-20",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-20",
+      "title": "Chapter 20",
+      "numberLabel": "20",
+      "sortKey": 20.0
+    },
+    {
+      "id": "chapter-21",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-21",
+      "title": "Chapter 21",
+      "numberLabel": "21",
+      "sortKey": 21.0
+    },
+    {
+      "id": "chapter-21-1",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-21-1",
+      "title": "Chapter 21.1",
+      "numberLabel": "21.1",
+      "sortKey": 21.1
+    },
+    {
+      "id": "chapter-22",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-22",
+      "title": "Chapter 22",
+      "numberLabel": "22",
+      "sortKey": 22.0
+    },
+    {
+      "id": "chapter-22-1",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-22-1",
+      "title": "Chapter 22.1",
+      "numberLabel": "22.1",
+      "sortKey": 22.1
+    },
+    {
+      "id": "chapter-22-2",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-22-2",
+      "title": "Chapter 22.2",
+      "numberLabel": "22.2",
+      "sortKey": 22.2
+    },
+    {
+      "id": "chapter-22-3",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-22-3",
+      "title": "Chapter 22.3",
+      "numberLabel": "22.3",
+      "sortKey": 22.3
+    },
+    {
+      "id": "chapter-23",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-23",
+      "title": "Chapter 23",
+      "numberLabel": "23",
+      "sortKey": 23.0
+    },
+    {
+      "id": "chapter-23-1",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-23-1",
+      "title": "Chapter 23.1",
+      "numberLabel": "23.1",
+      "sortKey": 23.1
+    },
+    {
+      "id": "chapter-23-2",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-23-2",
+      "title": "Chapter 23.2",
+      "numberLabel": "23.2",
+      "sortKey": 23.2
+    },
+    {
+      "id": "chapter-23-3",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-23-3",
+      "title": "Chapter 23.3",
+      "numberLabel": "23.3",
+      "sortKey": 23.3
+    },
+    {
+      "id": "chapter-24",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-24",
+      "title": "Chapter 24",
+      "numberLabel": "24",
+      "sortKey": 24.0
+    },
+    {
+      "id": "chapter-24-1",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-24-1",
+      "title": "Chapter 24.1",
+      "numberLabel": "24.1",
+      "sortKey": 24.1
+    },
+    {
+      "id": "chapter-25",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-25",
+      "title": "Chapter 25",
+      "numberLabel": "25",
+      "sortKey": 25.0
+    },
+    {
+      "id": "chapter-25-1",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-25-1",
+      "title": "Chapter 25.1",
+      "numberLabel": "25.1",
+      "sortKey": 25.1
+    },
+    {
+      "id": "chapter-26",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-26",
+      "title": "Chapter 26",
+      "numberLabel": "26",
+      "sortKey": 26.0
+    },
+    {
+      "id": "chapter-27",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-27",
+      "title": "Chapter 27",
+      "numberLabel": "27",
+      "sortKey": 27.0
+    },
+    {
+      "id": "chapter-27-1",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-27-1",
+      "title": "Chapter 27.1",
+      "numberLabel": "27.1",
+      "sortKey": 27.1
+    },
+    {
+      "id": "chapter-28",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-28",
+      "title": "Chapter 28",
+      "numberLabel": "28",
+      "sortKey": 28.0
+    },
+    {
+      "id": "chapter-28-1",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-28-1",
+      "title": "Chapter 28.1",
+      "numberLabel": "28.1",
+      "sortKey": 28.1
+    },
+    {
+      "id": "chapter-29",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-29",
+      "title": "Chapter 29",
+      "numberLabel": "29",
+      "sortKey": 29.0
+    },
+    {
+      "id": "chapter-29-1",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-29-1",
+      "title": "Chapter 29.1",
+      "numberLabel": "29.1",
+      "sortKey": 29.1
+    },
+    {
+      "id": "chapter-30",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-30",
+      "title": "Chapter 30",
+      "numberLabel": "30",
+      "sortKey": 30.0
+    },
+    {
+      "id": "chapter-31",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-31",
+      "title": "Chapter 31",
+      "numberLabel": "31",
+      "sortKey": 31.0
+    },
+    {
+      "id": "chapter-32",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-32",
+      "title": "Chapter 32",
+      "numberLabel": "32",
+      "sortKey": 32.0
+    },
+    {
+      "id": "chapter-33",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-33",
+      "title": "Chapter 33",
+      "numberLabel": "33",
+      "sortKey": 33.0
+    },
+    {
+      "id": "chapter-34",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-34",
+      "title": "Chapter 34",
+      "numberLabel": "34",
+      "sortKey": 34.0
+    },
+    {
+      "id": "chapter-35",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-35",
+      "title": "Chapter 35",
+      "numberLabel": "35",
+      "sortKey": 35.0
+    },
+    {
+      "id": "chapter-36",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-36",
+      "title": "Chapter 36",
+      "numberLabel": "36",
+      "sortKey": 36.0
+    },
+    {
+      "id": "chapter-37",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-37",
+      "title": "Chapter 37",
+      "numberLabel": "37",
+      "sortKey": 37.0
+    },
+    {
+      "id": "chapter-38",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-38",
+      "title": "Chapter 38",
+      "numberLabel": "38",
+      "sortKey": 38.0
+    },
+    {
+      "id": "chapter-39",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-39",
+      "title": "Chapter 39",
+      "numberLabel": "39",
+      "sortKey": 39.0
+    },
+    {
+      "id": "chapter-40",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-40",
+      "title": "Chapter 40",
+      "numberLabel": "40",
+      "sortKey": 40.0
+    },
+    {
+      "id": "chapter-41",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-41",
+      "title": "Chapter 41",
+      "numberLabel": "41",
+      "sortKey": 41.0
+    },
+    {
+      "id": "chapter-42",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-42",
+      "title": "Chapter 42",
+      "numberLabel": "42",
+      "sortKey": 42.0
+    },
+    {
+      "id": "chapter-43",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-43",
+      "title": "Chapter 43",
+      "numberLabel": "43",
+      "sortKey": 43.0
+    },
+    {
+      "id": "chapter-44",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-44",
+      "title": "Chapter 44",
+      "numberLabel": "44",
+      "sortKey": 44.0
+    },
+    {
+      "id": "chapter-45",
+      "url": "https://truyenqq.com.vn/justice-league/chapter-45",
+      "title": "Chapter 45",
+      "numberLabel": "45",
+      "sortKey": 45.0
+    }
+  ],
+  "reader": {
+    "targetId": "3C22EB839BEACEF1C057D3D5ACB49FD5",
+    "created": true
+  },
+  "collectedAt": "2026-12-20T12:09:31.038845+00:00",
+  "authorEvidence": {
+    "kind": "page-credit",
+    "chapterUrl": "https://truyenqq.com.vn/justice-league/chapter-1",
+    "imageUrl": "https://s40.cc3t.net/chapters/b8912/chapter-1/justice-league-6.jpg",
+    "credit": "Geoff Johns — Writer",
+    "verifiedBy": "visual inspection of downloaded page 7"
+  }
+}

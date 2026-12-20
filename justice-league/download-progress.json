@@ -1,0 +1,842 @@
+{
+  "seriesId": "truyenqq-8912",
+  "title": "Justice League",
+  "url": "https://truyenqq.com.vn/justice-league",
+  "complete": true,
+  "chapterCount": 59,
+  "expectedChapters": 59,
+  "pageCount": 1637,
+  "totalBytes": 599225133,
+  "chapters": [
+    {
+      "id": "chapter-1",
+      "complete": true,
+      "pages": 31,
+      "expectedPages": 31,
+      "bytes": 8486899,
+      "errors": 0
+    },
+    {
+      "id": "chapter-2",
+      "complete": true,
+      "pages": 30,
+      "expectedPages": 30,
+      "bytes": 7639682,
+      "errors": 0
+    },
+    {
+      "id": "chapter-3",
+      "complete": true,
+      "pages": 29,
+      "expectedPages": 29,
+      "bytes": 8144718,
+      "errors": 0
+    },
+    {
+      "id": "chapter-4",
+      "complete": true,
+      "pages": 30,
+      "expectedPages": 30,
+      "bytes": 8406242,
+      "errors": 0
+    },
+    {
+      "id": "chapter-5",
+      "complete": true,
+      "pages": 29,
+      "expectedPages": 29,
+      "bytes": 7929692,
+      "errors": 0
+    },
+    {
+      "id": "chapter-6",
+      "complete": true,
+      "pages": 31,
+      "expectedPages": 31,
+      "bytes": 10775471,
+      "errors": 0
+    },
+    {
+      "id": "chapter-7",
+      "complete": true,
+      "pages": 38,
+      "expectedPages": 38,
+      "bytes": 13515867,
+      "errors": 0
+    },
+    {
+      "id": "chapter-8",
+      "complete": true,
+      "pages": 38,
+      "expectedPages": 38,
+      "bytes": 14160318,
+      "errors": 0
+    },
+    {
+      "id": "chapter-9",
+      "complete": true,
+      "pages": 35,
+      "expectedPages": 35,
+      "bytes": 13833582,
+      "errors": 0
+    },
+    {
+      "id": "chapter-10",
+      "complete": true,
+      "pages": 35,
+      "expectedPages": 35,
+      "bytes": 13413824,
+      "errors": 0
+    },
+    {
+      "id": "chapter-11",
+      "complete": true,
+      "pages": 32,
+      "expectedPages": 32,
+      "bytes": 12942092,
+      "errors": 0
+    },
+    {
+      "id": "chapter-12",
+      "complete": true,
+      "pages": 34,
+      "expectedPages": 34,
+      "bytes": 13549410,
+      "errors": 0
+    },
+    {
+      "id": "chapter-13",
+      "complete": true,
+      "pages": 33,
+      "expectedPages": 33,
+      "bytes": 10826339,
+      "errors": 0
+    },
+    {
+      "id": "chapter-14",
+      "complete": true,
+      "pages": 29,
+      "expectedPages": 29,
+      "bytes": 13409904,
+      "errors": 0
+    },
+    {
+      "id": "chapter-15",
+      "complete": true,
+      "pages": 39,
+      "expectedPages": 39,
+      "bytes": 15726275,
+      "errors": 0
+    },
+    {
+      "id": "chapter-15-1",
+      "complete": true,
+      "pages": 27,
+      "expectedPages": 27,
+      "bytes": 11192403,
+      "errors": 0
+    },
+    {
+      "id": "chapter-16",
+      "complete": true,
+      "pages": 35,
+      "expectedPages": 35,
+      "bytes": 14281693,
+      "errors": 0
+    },
+    {
+      "id": "chapter-16-1",
+      "complete": true,
+      "pages": 24,
+      "expectedPages": 24,
+      "bytes": 9431703,
+      "errors": 0
+    },
+    {
+      "id": "chapter-17",
+      "complete": true,
+      "pages": 30,
+      "expectedPages": 30,
+      "bytes": 12948374,
+      "errors": 0
+    },
+    {
+      "id": "chapter-18",
+      "complete": true,
+      "pages": 30,
+      "expectedPages": 30,
+      "bytes": 10478477,
+      "errors": 0
+    },
+    {
+      "id": "chapter-19",
+      "complete": true,
+      "pages": 30,
+      "expectedPages": 30,
+      "bytes": 11495721,
+      "errors": 0
+    },
+    {
+      "id": "chapter-20",
+      "complete": true,
+      "pages": 31,
+      "expectedPages": 31,
+      "bytes": 11631758,
+      "errors": 0
+    },
+    {
+      "id": "chapter-21",
+      "complete": true,
+      "pages": 31,
+      "expectedPages": 31,
+      "bytes": 12435051,
+      "errors": 0
+    },
+    {
+      "id": "chapter-21-1",
+      "complete": true,
+      "pages": 23,
+      "expectedPages": 23,
+      "bytes": 7990324,
+      "errors": 0
+    },
+    {
+      "id": "chapter-22",
+      "complete": true,
+      "pages": 35,
+      "expectedPages": 35,
+      "bytes": 13158101,
+      "errors": 0
+    },
+    {
+      "id": "chapter-22-1",
+      "complete": true,
+      "pages": 23,
+      "expectedPages": 23,
+      "bytes": 8378608,
+      "errors": 0
+    },
+    {
+      "id": "chapter-22-2",
+      "complete": true,
+      "pages": 24,
+      "expectedPages": 24,
+      "bytes": 9196157,
+      "errors": 0
+    },
+    {
+      "id": "chapter-22-3",
+      "complete": true,
+      "pages": 22,
+      "expectedPages": 22,
+      "bytes": 9899444,
+      "errors": 0
+    },
+    {
+      "id": "chapter-23",
+      "complete": true,
+      "pages": 21,
+      "expectedPages": 21,
+      "bytes": 6866934,
+      "errors": 0
+    },
+    {
+      "id": "chapter-23-1",
+      "complete": true,
+      "pages": 36,
+      "expectedPages": 36,
+      "bytes": 11563032,
+      "errors": 0
+    },
+    {
+      "id": "chapter-23-2",
+      "complete": true,
+      "pages": 21,
+      "expectedPages": 21,
+      "bytes": 8064762,
+      "errors": 0
+    },
+    {
+      "id": "chapter-23-3",
+      "complete": true,
+      "pages": 26,
+      "expectedPages": 26,
+      "bytes": 8166344,
+      "errors": 0
+    },
+    {
+      "id": "chapter-24",
+      "complete": true,
+      "pages": 24,
+      "expectedPages": 24,
+      "bytes": 8779578,
+      "errors": 0
+    },
+    {
+      "id": "chapter-24-1",
+      "complete": true,
+      "pages": 25,
+      "expectedPages": 25,
+      "bytes": 8078817,
+      "errors": 0
+    },
+    {
+      "id": "chapter-25",
+      "complete": true,
+      "pages": 25,
+      "expectedPages": 25,
+      "bytes": 7881285,
+      "errors": 0
+    },
+    {
+      "id": "chapter-25-1",
+      "complete": true,
+      "pages": 25,
+      "expectedPages": 25,
+      "bytes": 8209598,
+      "errors": 0
+    },
+    {
+      "id": "chapter-26",
+      "complete": true,
+      "pages": 25,
+      "expectedPages": 25,
+      "bytes": 8891666,
+      "errors": 0
+    },
+    {
+      "id": "chapter-27",
+      "complete": true,
+      "pages": 24,
+      "expectedPages": 24,
+      "bytes": 8721631,
+      "errors": 0
+    },
+    {
+      "id": "chapter-27-1",
+      "complete": true,
+      "pages": 22,
+      "expectedPages": 22,
+      "bytes": 7496130,
+      "errors": 0
+    },
+    {
+      "id": "chapter-28",
+      "complete": true,
+      "pages": 26,
+      "expectedPages": 26,
+      "bytes": 10366581,
+      "errors": 0
+    },
+    {
+      "id": "chapter-28-1",
+      "complete": true,
+      "pages": 26,
+      "expectedPages": 26,
+      "bytes": 8427773,
+      "errors": 0
+    },
+    {
+      "id": "chapter-29",
+      "complete": true,
+      "pages": 27,
+      "expectedPages": 27,
+      "bytes": 10758382,
+      "errors": 0
+    },
+    {
+      "id": "chapter-29-1",
+      "complete": true,
+      "pages": 41,
+      "expectedPages": 41,
+      "bytes": 18797074,
+      "errors": 0
+    },
+    {
+      "id": "chapter-30",
+      "complete": true,
+      "pages": 23,
+      "expectedPages": 23,
+      "bytes": 8259381,
+      "errors": 0
+    },
+    {
+      "id": "chapter-31",
+      "complete": true,
+      "pages": 23,
+      "expectedPages": 23,
+      "bytes": 6904052,
+      "errors": 0
+    },
+    {
+      "id": "chapter-32",
+      "complete": true,
+      "pages": 22,
+      "expectedPages": 22,
+      "bytes": 7295112,
+      "errors": 0
+    },
+    {
+      "id": "chapter-33",
+      "complete": true,
+      "pages": 21,
+      "expectedPages": 21,
+      "bytes": 6291854,
+      "errors": 0
+    },
+    {
+      "id": "chapter-34",
+      "complete": true,
+      "pages": 21,
+      "expectedPages": 21,
+      "bytes": 7456177,
+      "errors": 0
+    },
+    {
+      "id": "chapter-35",
+      "complete": true,
+      "pages": 24,
+      "expectedPages": 24,
+      "bytes": 7026505,
+      "errors": 0
+    },
+    {
+      "id": "chapter-36",
+      "complete": true,
+      "pages": 21,
+      "expectedPages": 21,
+      "bytes": 7483221,
+      "errors": 0
+    },
+    {
+      "id": "chapter-37",
+      "complete": true,
+      "pages": 19,
+      "expectedPages": 19,
+      "bytes": 6668477,
+      "errors": 0
+    },
+    {
+      "id": "chapter-38",
+      "complete": true,
+      "pages": 22,
+      "expectedPages": 22,
+      "bytes": 8088628,
+      "errors": 0
+    },
+    {
+      "id": "chapter-39",
+      "complete": true,
+      "pages": 23,
+      "expectedPages": 23,
+      "bytes": 10735663,
+      "errors": 0
+    },
+    {
+      "id": "chapter-40",
+      "complete": true,
+      "pages": 32,
+      "expectedPages": 32,
+      "bytes": 13307422,
+      "errors": 0
+    },
+    {
+      "id": "chapter-41",
+      "complete": true,
+      "pages": 41,
+      "expectedPages": 41,
+      "bytes": 14837469,
+      "errors": 0
+    },
+    {
+      "id": "chapter-42",
+      "complete": true,
+      "pages": 24,
+      "expectedPages": 24,
+      "bytes": 8458904,
+      "errors": 0
+    },
+    {
+      "id": "chapter-43",
+      "complete": true,
+      "pages": 24,
+      "expectedPages": 24,
+      "bytes": 8133981,
+      "errors": 0
+    },
+    {
+      "id": "chapter-44",
+      "complete": true,
+      "pages": 21,
+      "expectedPages": 21,
+      "bytes": 10404170,
+      "errors": 0
+    },
+    {
+      "id": "chapter-45",
+      "complete": true,
+      "pages": 24,
+      "expectedPages": 24,
+      "bytes": 11526401,
+      "errors": 0
+    }
+  ],
+  "phase": "source-count-audit",
+  "planAudits": [
+    {
+      "id": "chapter-1",
+      "previousPages": 31,
+      "sourcePages": 31,
+      "changed": false
+    },
+    {
+      "id": "chapter-2",
+      "previousPages": 30,
+      "sourcePages": 30,
+      "changed": false
+    },
+    {
+      "id": "chapter-3",
+      "previousPages": 29,
+      "sourcePages": 29,
+      "changed": false
+    },
+    {
+      "id": "chapter-4",
+      "previousPages": 30,
+      "sourcePages": 30,
+      "changed": false
+    },
+    {
+      "id": "chapter-5",
+      "previousPages": 29,
+      "sourcePages": 29,
+      "changed": false
+    },
+    {
+      "id": "chapter-6",
+      "previousPages": 31,
+      "sourcePages": 31,
+      "changed": false
+    },
+    {
+      "id": "chapter-7",
+      "previousPages": 38,
+      "sourcePages": 38,
+      "changed": false
+    },
+    {
+      "id": "chapter-8",
+      "previousPages": 38,
+      "sourcePages": 38,
+      "changed": false
+    },
+    {
+      "id": "chapter-9",
+      "previousPages": 35,
+      "sourcePages": 35,
+      "changed": false
+    },
+    {
+      "id": "chapter-10",
+      "previousPages": 35,
+      "sourcePages": 35,
+      "changed": false
+    },
+    {
+      "id": "chapter-11",
+      "previousPages": 32,
+      "sourcePages": 32,
+      "changed": false
+    },
+    {
+      "id": "chapter-12",
+      "previousPages": 34,
+      "sourcePages": 34,
+      "changed": false
+    },
+    {
+      "id": "chapter-13",
+      "previousPages": 33,
+      "sourcePages": 33,
+      "changed": false
+    },
+    {
+      "id": "chapter-14",
+      "previousPages": 29,
+      "sourcePages": 29,
+      "changed": false
+    },
+    {
+      "id": "chapter-15",
+      "previousPages": 39,
+      "sourcePages": 39,
+      "changed": false
+    },
+    {
+      "id": "chapter-15-1",
+      "previousPages": 27,
+      "sourcePages": 27,
+      "changed": false
+    },
+    {
+      "id": "chapter-16",
+      "previousPages": 35,
+      "sourcePages": 35,
+      "changed": false
+    },
+    {
+      "id": "chapter-16-1",
+      "previousPages": 24,
+      "sourcePages": 24,
+      "changed": false
+    },
+    {
+      "id": "chapter-17",
+      "previousPages": 30,
+      "sourcePages": 30,
+      "changed": false
+    },
+    {
+      "id": "chapter-18",
+      "previousPages": 30,
+      "sourcePages": 30,
+      "changed": false
+    },
+    {
+      "id": "chapter-19",
+      "previousPages": 30,
+      "sourcePages": 30,
+      "changed": false
+    },
+    {
+      "id": "chapter-20",
+      "previousPages": 31,
+      "sourcePages": 31,
+      "changed": false
+    },
+    {
+      "id": "chapter-21",
+      "previousPages": 31,
+      "sourcePages": 31,
+      "changed": false
+    },
+    {
+      "id": "chapter-21-1",
+      "previousPages": 23,
+      "sourcePages": 23,
+      "changed": false
+    },
+    {
+      "id": "chapter-22",
+      "previousPages": 35,
+      "sourcePages": 35,
+      "changed": false
+    },
+    {
+      "id": "chapter-22-1",
+      "previousPages": 23,
+      "sourcePages": 23,
+      "changed": false
+    },
+    {
+      "id": "chapter-22-2",
+      "previousPages": 24,
+      "sourcePages": 24,
+      "changed": false
+    },
+    {
+      "id": "chapter-22-3",
+      "previousPages": 22,
+      "sourcePages": 22,
+      "changed": false
+    },
+    {
+      "id": "chapter-23",
+      "previousPages": 21,
+      "sourcePages": 21,
+      "changed": false
+    },
+    {
+      "id": "chapter-23-1",
+      "previousPages": 36,
+      "sourcePages": 36,
+      "changed": false
+    },
+    {
+      "id": "chapter-23-2",
+      "previousPages": 21,
+      "sourcePages": 21,
+      "changed": false
+    },
+    {
+      "id": "chapter-23-3",
+      "previousPages": 26,
+      "sourcePages": 26,
+      "changed": false
+    },
+    {
+      "id": "chapter-24",
+      "previousPages": 24,
+      "sourcePages": 24,
+      "changed": false
+    },
+    {
+      "id": "chapter-24-1",
+      "previousPages": 25,
+      "sourcePages": 25,
+      "changed": false
+    },
+    {
+      "id": "chapter-25",
+      "previousPages": 25,
+      "sourcePages": 25,
+      "changed": false
+    },
+    {
+      "id": "chapter-25-1",
+      "previousPages": 25,
+      "sourcePages": 25,
+      "changed": false
+    },
+    {
+      "id": "chapter-26",
+      "previousPages": 25,
+      "sourcePages": 25,
+      "changed": false
+    },
+    {
+      "id": "chapter-27",
+      "previousPages": 24,
+      "sourcePages": 24,
+      "changed": false
+    },
+    {
+      "id": "chapter-27-1",
+      "previousPages": 22,
+      "sourcePages": 22,
+      "changed": false
+    },
+    {
+      "id": "chapter-28",
+      "previousPages": 26,
+      "sourcePages": 26,
+      "changed": false
+    },
+    {
+      "id": "chapter-28-1",
+      "previousPages": 26,
+      "sourcePages": 26,
+      "changed": false
+    },
+    {
+      "id": "chapter-29",
+      "previousPages": 27,
+      "sourcePages": 27,
+      "changed": false
+    },
+    {
+      "id": "chapter-29-1",
+      "previousPages": 41,
+      "sourcePages": 41,
+      "changed": false
+    },
+    {
+      "id": "chapter-30",
+      "previousPages": 23,
+      "sourcePages": 23,
+      "changed": false
+    },
+    {
+      "id": "chapter-31",
+      "previousPages": 23,
+      "sourcePages": 23,
+      "changed": false
+    },
+    {
+      "id": "chapter-32",
+      "previousPages": 8,
+      "sourcePages": 22,
+      "changed": true
+    },
+    {
+      "id": "chapter-33",
+      "previousPages": 21,
+      "sourcePages": 21,
+      "changed": false
+    },
+    {
+      "id": "chapter-34",
+      "previousPages": 21,
+      "sourcePages": 21,
+      "changed": false
+    },
+    {
+      "id": "chapter-35",
+      "previousPages": 24,
+      "sourcePages": 24,
+      "changed": false
+    },
+    {
+      "id": "chapter-36",
+      "previousPages": 21,
+      "sourcePages": 21,
+      "changed": false
+    },
+    {
+      "id": "chapter-37",
+      "previousPages": 19,
+      "sourcePages": 19,
+      "changed": false
+    },
+    {
+      "id": "chapter-38",
+      "previousPages": 22,
+      "sourcePages": 22,
+      "changed": false
+    },
+    {
+      "id": "chapter-39",
+      "previousPages": 23,
+      "sourcePages": 23,
+      "changed": false
+    },
+    {
+      "id": "chapter-40",
+      "previousPages": 32,
+      "sourcePages": 32,
+      "changed": false
+    },
+    {
+      "id": "chapter-41",
+      "previousPages": 41,
+      "sourcePages": 41,
+      "changed": false
+    },
+    {
+      "id": "chapter-42",
+      "previousPages": 24,
+      "sourcePages": 24,
+      "changed": false
+    },
+    {
+      "id": "chapter-43",
+      "previousPages": 24,
+      "sourcePages": 24,
+      "changed": false
+    },
+    {
+      "id": "chapter-44",
+      "previousPages": 21,
+      "sourcePages": 21,
+      "changed": false
+    },
+    {
+      "id": "chapter-45",
+      "previousPages": 24,
+      "sourcePages": 24,
+      "changed": false
+    }
+  ],
+  "updatedAt": "2026-12-20T12:24:34.778Z"
+}

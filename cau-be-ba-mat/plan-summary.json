@@ -1,0 +1,71 @@
+{
+  "postId": "4048",
+  "title": "Cậu bé ba mắt",
+  "chapterCount": 10,
+  "imageChapters": 0,
+  "pdfChapters": 10,
+  "folderLinks": 0,
+  "imagePages": 0,
+  "chapters": [
+    {
+      "id": "tap-1",
+      "title": "Tập 1",
+      "kind": "drive-pdf",
+      "pages": null
+    },
+    {
+      "id": "tap-2",
+      "title": "Tập 2",
+      "kind": "drive-pdf",
+      "pages": null
+    },
+    {
+      "id": "tap-3",
+      "title": "Tập 3",
+      "kind": "drive-pdf",
+      "pages": null
+    },
+    {
+      "id": "tap-4",
+      "title": "Tập 4",
+      "kind": "drive-pdf",
+      "pages": null
+    },
+    {
+      "id": "tap-5",
+      "title": "Tập 5",
+      "kind": "drive-pdf",
+      "pages": null
+    },
+    {
+      "id": "tap-6",
+      "title": "Tập 6",
+      "kind": "drive-pdf",
+      "pages": null
+    },
+    {
+      "id": "tap-7",
+      "title": "Tập 7",
+      "kind": "drive-pdf",
+      "pages": null
+    },
+    {
+      "id": "tap-8",
+      "title": "Tập 8",
+      "kind": "drive-pdf",
+      "pages": null
+    },
+    {
+      "id": "tap-9",
+      "title": "Tập 9",
+      "kind": "drive-pdf",
+      "pages": null
+    },
+    {
+      "id": "tap-10",
+      "title": "Tập 10",
+      "kind": "drive-pdf",
+      "pages": null
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "url": "https://truyenqq.com.vn/batman-white-knight",
+  "canonical": "https://truyenqq.com.vn/batman-white-knight",
+  "title": "Batman: White Knight",
+  "sourceRef": "4979",
+  "slug": "batman-white-knight",
+  "author": "Sean Murphy",
+  "alternateTitle": "Hiệp Sĩ Minh Bạch",
+  "description": "Joker được chữa khỏi bệnh và trở thành người hùng, trong khi Batman ngày càng vượt quá giới hạn. Vai trò của hai người đảo ngược, đẩy Gotham vào một cuộc đối đầu mới.",
+  "sourceDescription": "Trong một thế giới mà Joker được dứt bệnh và trở thành người thiện, còn Batman thì đi quá giới hạn của mình mà không ai ngăn được, cùng với việc Alfred nằm hấp hối, liệu điều gì sẽ xảy đến với Gotham khi Batman bị bắt giữ và giam lỏng tại Nhà Thương Điên Arkham, còn Joker lại trở thành Hiệp Sĩ Minh Bạch?",
+  "lines": [
+    {
+      "label": "Tên khác:",
+      "text": "Hiệp Sĩ Minh Bạch"
+    },
+    {
+      "label": "Tác giả:",
+      "text": "Đang Cập Nhật"
+    },
+    {
+      "label": "Trạng thái:",
+      "text": "Đang ra"
+    },
+    {
+      "label": "Lượt view:",
+      "text": "8.530"
+    },
+    {
+      "label": "Thể loại:",
+      "text": "Action , Psychological , Comic , Detective"
+    },
+    {
+      "label": "Cập nhật cuối:",
+      "text": "24/03/2025"
+    },
+    {
+      "label": "Đánh giá:",
+      "text": ""
+    }
+  ],
+  "genres": [
+    {
+      "name": "Action",
+      "slug": "action"
+    },
+    {
+      "name": "Psychological",
+      "slug": "psychological"
+    },
+    {
+      "name": "Comic",
+      "slug": "comic"
+    },
+    {
+      "name": "Detective",
+      "slug": "detective"
+    }
+  ],
+  "cover": "https://truyenqq.com.vn/media/book/batman-white-knight-GJSJ.jpg",
+  "chapters": [
+    {
+      "id": "chapter-1-1",
+      "url": "https://truyenqq.com.vn/batman-white-knight/chapter-1-1",
+      "title": "Chapter 1.1",
+      "numberLabel": "1.1",
+      "sortKey": 1.1
+    },
+    {
+      "id": "chapter-1-2",
+      "url": "https://truyenqq.com.vn/batman-white-knight/chapter-1-2",
+      "title": "Chapter 1.2",
+      "numberLabel": "1.2",
+      "sortKey": 1.2
+    },
+    {
+      "id": "chapter-2-1",
+      "url": "https://truyenqq.com.vn/batman-white-knight/chapter-2-1",
+      "title": "Chapter 2.1",
+      "numberLabel": "2.1",
+      "sortKey": 2.1
+    },
+    {
+      "id": "chapter-2-5",
+      "url": "https://truyenqq.com.vn/batman-white-knight/chapter-2-5",
+      "title": "Chapter 2.5",
+      "numberLabel": "2.5",
+      "sortKey": 2.5
+    }
+  ],
+  "reader": {
+    "targetId": "FC91051F3CF31F0DF3930CFA66BB81D9",
+    "created": true
+  },
+  "collectedAt": "2026-12-20T12:02:29.716Z",
+  "authorEvidence": {
+    "kind": "page-credit",
+    "chapterUrl": "https://truyenqq.com.vn/batman-white-knight/chapter-1-1",
+    "imageUrl": "https://s35.cc3t.net/chapters/b4979/chapter-1-1/batman-white-knight-1.jpg",
+    "credit": "Sean Murphy — Script, Art, Covers",
+    "verifiedBy": "visual inspection of downloaded page"
+  }
+}

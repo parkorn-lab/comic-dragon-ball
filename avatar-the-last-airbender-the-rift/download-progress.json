@@ -1,0 +1,136 @@
+{
+  "seriesId": "truyenqq-8860",
+  "title": "Avatar: The Last Airbender - The Rift",
+  "url": "https://truyenqq.com.vn/avatar-the-last-airbender-the-rift",
+  "complete": true,
+  "chapterCount": 8,
+  "expectedChapters": 8,
+  "pageCount": 224,
+  "totalBytes": 84693889,
+  "chapters": [
+    {
+      "id": "chapter-1-1",
+      "complete": true,
+      "pages": 35,
+      "expectedPages": 35,
+      "bytes": 15601172,
+      "errors": 0
+    },
+    {
+      "id": "chapter-1-2",
+      "complete": true,
+      "pages": 39,
+      "expectedPages": 39,
+      "bytes": 17339474,
+      "errors": 0
+    },
+    {
+      "id": "chapter-2-1",
+      "complete": true,
+      "pages": 25,
+      "expectedPages": 25,
+      "bytes": 4854901,
+      "errors": 0
+    },
+    {
+      "id": "chapter-2-2",
+      "complete": true,
+      "pages": 23,
+      "expectedPages": 23,
+      "bytes": 8371519,
+      "errors": 0
+    },
+    {
+      "id": "chapter-2-3",
+      "complete": true,
+      "pages": 27,
+      "expectedPages": 27,
+      "bytes": 10228144,
+      "errors": 0
+    },
+    {
+      "id": "chapter-3-1",
+      "complete": true,
+      "pages": 26,
+      "expectedPages": 26,
+      "bytes": 9225791,
+      "errors": 0
+    },
+    {
+      "id": "chapter-3-2",
+      "complete": true,
+      "pages": 26,
+      "expectedPages": 26,
+      "bytes": 9816370,
+      "errors": 0
+    },
+    {
+      "id": "chapter-3-3",
+      "complete": true,
+      "pages": 23,
+      "expectedPages": 23,
+      "bytes": 9256518,
+      "errors": 0
+    }
+  ],
+  "phase": "download",
+  "planAudits": [
+    {
+      "id": "chapter-1-1",
+      "previousPages": null,
+      "sourcePages": 35,
+      "created": true,
+      "changed": false
+    },
+    {
+      "id": "chapter-1-2",
+      "previousPages": null,
+      "sourcePages": 39,
+      "created": true,
+      "changed": false
+    },
+    {
+      "id": "chapter-2-1",
+      "previousPages": null,
+      "sourcePages": 25,
+      "created": true,
+      "changed": false
+    },
+    {
+      "id": "chapter-2-2",
+      "previousPages": null,
+      "sourcePages": 23,
+      "created": true,
+      "changed": false
+    },
+    {
+      "id": "chapter-2-3",
+      "previousPages": null,
+      "sourcePages": 27,
+      "created": true,
+      "changed": false
+    },
+    {
+      "id": "chapter-3-1",
+      "previousPages": null,
+      "sourcePages": 26,
+      "created": true,
+      "changed": false
+    },
+    {
+      "id": "chapter-3-2",
+      "previousPages": null,
+      "sourcePages": 26,
+      "created": true,
+      "changed": false
+    },
+    {
+      "id": "chapter-3-3",
+      "previousPages": null,
+      "sourcePages": 23,
+      "created": true,
+      "changed": false
+    }
+  ],
+  "updatedAt": "2026-12-20T12:30:48.875Z"
+}

@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "seriesId": "truyenqq-4979",
+  "editionId": "truyenqq-4979-vi",
+  "chapterId": "truyenqq-4979-chapter-2-5",
+  "revision": 1,
+  "readingDirection": "ltr",
+  "layout": "paged",
+  "rights": {
+    "sourceId": "truyenqq-local",
+    "evidenceId": "owner-local-import-20261220",
+    "attribution": "TruyenQQ · nhập cục bộ theo yêu cầu chủ dự án",
+    "onlineAllowed": false,
+    "offlineAllowed": false
+  },
+  "pages": [
+    {
+      "pageId": "p-1",
+      "order": 1,
+      "assetKey": "pages/73bbb6df187874096d9b598a55b672dd91212c3b3e10108a8d5b9459deed1463.jpg",
+      "width": 1000,
+      "height": 1537,
+      "mime": "image/jpeg",
+      "bytes": 325628,
+      "sha256": "73bbb6df187874096d9b598a55b672dd91212c3b3e10108a8d5b9459deed1463"
+    },
+    {
+      "pageId": "p-2",
+      "order": 2,
+      "assetKey": "pages/f94659557d71726f186552c0b61610cf88ea4b9bcd42775c077ba568ba0234ad.jpg",
+      "width": 1000,
+      "height": 1537,
+      "mime": "image/jpeg",
+      "bytes": 469798,
+      "sha256": "f94659557d71726f186552c0b61610cf88ea4b9bcd42775c077ba568ba0234ad"
+    },
+    {
+      "pageId": "p-3",
+      "order": 3,
+      "assetKey": "pages/e89a931b561a5367afb6047e621a6189fe6906367e8a17dd199ff18955cad240.jpg",
+      "width": 1000,
+      "height": 1537,
+      "mime": "image/jpeg",
+      "bytes": 410685,
+      "sha256": "e89a931b561a5367afb6047e621a6189fe6906367e8a17dd199ff18955cad240"
+    },
+    {
+      "pageId": "p-4",
+      "order": 4,
+      "assetKey": "pages/4f4a47118fefee30341bad0a508d7c03d29d878ad2abe9a6663ce59a82ce67a3.jpg",
+      "width": 1000,
+      "height": 1537,
+      "mime": "image/jpeg",
+      "bytes": 342061,
+      "sha256": "4f4a47118fefee30341bad0a508d7c03d29d878ad2abe9a6663ce59a82ce67a3"
+    },
+    {
+      "pageId": "p-5",
+      "order": 5,
+      "assetKey": "pages/76e41b881500f1c9bc0a459d705b7d8cf89ae10b394b5d1d0ff9e46a82c305a6.jpg",
+      "width": 1000,
+      "height": 1537,
+      "mime": "image/jpeg",
+      "bytes": 556572,
+      "sha256": "76e41b881500f1c9bc0a459d705b7d8cf89ae10b394b5d1d0ff9e46a82c305a6"
+    },
+    {
+      "pageId": "p-6",
+      "order": 6,
+      "assetKey": "pages/d4d0a9bc42d7462498e5a082636cca2c16f3eab23cccffd704232be1efff28af.jpg",
+      "width": 1000,
+      "height": 1537,
+      "mime": "image/jpeg",
+      "bytes": 459707,
+      "sha256": "d4d0a9bc42d7462498e5a082636cca2c16f3eab23cccffd704232be1efff28af"
+    },
+    {
+      "pageId": "p-7",
+      "order": 7,
+      "assetKey": "pages/348a63eac6662b7e05ed1f52d8c862494102dc6c7631ec1697939ada83f088ad.jpg",
+      "width": 1000,
+      "height": 1537,
+      "mime": "image/jpeg",
+      "bytes": 366675,
+      "sha256": "348a63eac6662b7e05ed1f52d8c862494102dc6c7631ec1697939ada83f088ad"
+    },
+    {
+      "pageId": "p-8",
+      "order": 8,
+      "assetKey": "pages/6a54645797d0c17789534ca2f27783bbeca9ad9e31f225ff24ecc528a8dbb699.jpg",
+      "width": 1000,
+      "height": 769,
+      "mime": "image/jpeg",
+      "bytes": 224291,
+      "sha256": "6a54645797d0c17789534ca2f27783bbeca9ad9e31f225ff24ecc528a8dbb699"
+    },
+    {
+      "pageId": "p-9",
+      "order": 9,
+      "assetKey": "pages/6d46dab83b689fe354047c6350bb890bde5171610d4003afd1807713f04a2732.jpg",
+      "width": 1000,
+      "height": 1537,
+      "mime": "image/jpeg",
+      "bytes": 388434,
+      "sha256": "6d46dab83b689fe354047c6350bb890bde5171610d4003afd1807713f04a2732"
+    },
+    {
+      "pageId": "p-10",
+      "order": 10,
+      "assetKey": "pages/71ba6562e5500d66bcd0c75bebd9bc3c43a47d3838203882df55836dc7022a24.jpg",
+      "width": 1000,
+      "height": 1537,
+      "mime": "image/jpeg",
+      "bytes": 460518,
+      "sha256": "71ba6562e5500d66bcd0c75bebd9bc3c43a47d3838203882df55836dc7022a24"
+    },
+    {
+      "pageId": "p-11",
+      "order": 11,
+      "assetKey": "pages/68df1169f0a27a7a1e6fb613749989a9ad208ba420e0165175fc39c271ba85dc.jpg",
+      "width": 1000,
+      "height": 1537,
+      "mime": "image/jpeg",
+      "bytes": 286888,
+      "sha256": "68df1169f0a27a7a1e6fb613749989a9ad208ba420e0165175fc39c271ba85dc"
+    }
+  ]
+}
