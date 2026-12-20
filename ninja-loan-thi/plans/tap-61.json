@@ -1,0 +1,24 @@
+{
+  "title": "Tập 61",
+  "url": "https://truyentuoitho.com/manga/ninja-loan-thi/tap-61/",
+  "id": "tap-61",
+  "sortKey": 61,
+  "numberLabel": "61",
+  "sourceOrder": 4,
+  "kind": "blocked-images",
+  "pageCount": 242,
+  "observedImages": [
+    {
+      "order": 1,
+      "url": "https://truyentuoitho.anooymi.workers.dev/img?d=OEYEfx6a5msy7A1P7JwbmOvlfJuUNt1wCHwpSIYPdkWJG%2BGP6e1I7ku58Etjfm92krLrPC6XbMTzR%2FwYN65oca12%2BEOybCexfwf%2FIiS2Q3hm7lFibiaAQSwUOnxK1fnEmRabCXQIp3hCGEv2"
+    }
+  ],
+  "blocked": {
+    "httpStatus": 403,
+    "error": "Ảnh HTTP 403 / net::ERR_HTTP_RESPONSE_CODE_FAILURE",
+    "firstPageTested": true,
+    "checkedAt": "2026-12-16T17:21:54.010Z"
+  },
+  "orderEvidence": "Số data-index liên tục trong #cc khi trang tự dựng, chỉ kiểm tra ảnh đầu vì máy chủ từ chối",
+  "collectedAt": "2026-12-16T17:21:54.010Z"
+}

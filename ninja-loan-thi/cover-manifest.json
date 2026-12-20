@@ -1,0 +1,14 @@
+{
+  "order": 1,
+  "file": "cover.webp",
+  "sourceUrl": "https://img.truyentuoitho.com/Ninja%20loan%20thi/Ninja%20loan%20thi%20%20T01/0001-kcc.webp",
+  "sha256": "80259f7304ffbd266ab068ce862e2a02cbfdd89e7af984414122230f2f7a1895",
+  "bytes": 140462,
+  "mime": "image/webp",
+  "width": 1200,
+  "height": 1600,
+  "method": "chrome-network",
+  "assetKey": "pages/80259f7304ffbd266ab068ce862e2a02cbfdd89e7af984414122230f2f7a1895.webp",
+  "kind": "first-page-cover",
+  "sourcePage": "tap-1/001.webp"
+}

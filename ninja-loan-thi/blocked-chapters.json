@@ -1,0 +1,86 @@
+{
+  "seriesId": "truyentuoitho-1901",
+  "chapters": [
+    {
+      "id": "tap-56",
+      "title": "Tập 56",
+      "url": "https://truyentuoitho.com/manga/ninja-loan-thi/tap-56/",
+      "sourcePages": 243,
+      "httpStatus": 403,
+      "firstPageTested": true
+    },
+    {
+      "id": "tap-57",
+      "title": "Tập 57",
+      "url": "https://truyentuoitho.com/manga/ninja-loan-thi/tap-57/",
+      "sourcePages": 242,
+      "httpStatus": 403,
+      "firstPageTested": true
+    },
+    {
+      "id": "tap-58",
+      "title": "Tập 58",
+      "url": "https://truyentuoitho.com/manga/ninja-loan-thi/tap-58/",
+      "sourcePages": 243,
+      "httpStatus": 403,
+      "firstPageTested": true
+    },
+    {
+      "id": "tap-59",
+      "title": "Tập 59",
+      "url": "https://truyentuoitho.com/manga/ninja-loan-thi/tap-59/",
+      "sourcePages": 243,
+      "httpStatus": 403,
+      "firstPageTested": true
+    },
+    {
+      "id": "tap-60",
+      "title": "Tập 60",
+      "url": "https://truyentuoitho.com/manga/ninja-loan-thi/tap-60/",
+      "sourcePages": 244,
+      "httpStatus": 403,
+      "firstPageTested": true
+    },
+    {
+      "id": "tap-61",
+      "title": "Tập 61",
+      "url": "https://truyentuoitho.com/manga/ninja-loan-thi/tap-61/",
+      "sourcePages": 242,
+      "httpStatus": 403,
+      "firstPageTested": true
+    },
+    {
+      "id": "tap-62",
+      "title": "Tập 62",
+      "url": "https://truyentuoitho.com/manga/ninja-loan-thi/tap-62/",
+      "sourcePages": 244,
+      "httpStatus": 403,
+      "firstPageTested": true
+    },
+    {
+      "id": "tap-63",
+      "title": "Tập 63",
+      "url": "https://truyentuoitho.com/manga/ninja-loan-thi/tap-63/",
+      "sourcePages": 241,
+      "httpStatus": 403,
+      "firstPageTested": true
+    },
+    {
+      "id": "tap-64",
+      "title": "Tập 64",
+      "url": "https://truyentuoitho.com/manga/ninja-loan-thi/tap-64/",
+      "sourcePages": 249,
+      "httpStatus": 403,
+      "firstPageTested": true
+    },
+    {
+      "id": "tap-65",
+      "title": "Tập 65",
+      "url": "https://truyentuoitho.com/manga/ninja-loan-thi/tap-65/",
+      "sourcePages": 242,
+      "httpStatus": 403,
+      "firstPageTested": true
+    }
+  ],
+  "checkedAt": "2026-12-16T17:24:37.682Z"
+}

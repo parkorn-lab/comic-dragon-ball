@@ -1,0 +1,49 @@
+{
+  "id": "tap-56",
+  "dom": {
+    "src": null,
+    "complete": true,
+    "width": 0,
+    "height": 0,
+    "images": 240
+  },
+  "requestCount": 243,
+  "firstRequests": [
+    {
+      "requestId": "262756.85",
+      "url": "https://truyentuoitho.anooymi.workers.dev/img?d=eBy0%2Foxqckr1LwSyv8AgOFlIlyiBNWMjRh1StnZJvoyjy%2FdzSJnKB5Qe5vT%2FuSY5sbo%2B6%2FgU1276CO1grtgYWgfOsWnoVO9fGgwMEmb%2BEtWtAYG5Cg3y7gSGIm2KB0JKDlmzKCKZziOGWMwB",
+      "type": "Fetch",
+      "status": 403,
+      "mime": "text/plain"
+    },
+    {
+      "requestId": "262756.86",
+      "url": "https://truyentuoitho.anooymi.workers.dev/img?d=2ssU7snlo5z%2Fut%2BrD4r7FwHleot8Qmo45MevfbrOb37%2BPHJHXGDvCv2SO3hUveOXpax8%2BwYUwQ%2F0dx44cvgr6T7lPq%2BYdfFp2JtcxGr6cq9UCtHUNcLUqbTANh%2BBx7vEYWHzOg91SeGiQgso",
+      "type": "Fetch",
+      "status": 403,
+      "mime": "text/plain"
+    },
+    {
+      "requestId": "262756.87",
+      "url": "https://truyentuoitho.anooymi.workers.dev/img?d=%2B8iNerzFvWD26V1QjeRHr0ZJ0Y%2Ba1s4FqWmPI9kqKvNexXX%2B5s%2Fw5D0NHKpPc9xwwPhrJkpp0c2hLC1tBW7i09hqqIlTChtO7BJ50sajngkv7nIXut4PRY9dFJfXIpWG31b8IvAmmKOlNVLP",
+      "type": "Fetch",
+      "status": 403,
+      "mime": "text/plain"
+    },
+    {
+      "requestId": "262756.88",
+      "url": "https://truyentuoitho.anooymi.workers.dev/img?d=d%2Bg5Oj3R8F74m2Lz2SHaiH6Apn%2F6lTmXS1AFMV9co9QgPfUKbdOVLvbIAFyoMUGNEEaqCilm87sLXda9%2BoFJ70Qd%2FHunb4uKxbvALHafGLC3ymLaDR3aHk8a3eEhcHQgOmEq3PKccLmyiGH9",
+      "type": "Fetch",
+      "status": 403,
+      "mime": "text/plain"
+    },
+    {
+      "requestId": "262756.89",
+      "url": "https://truyentuoitho.anooymi.workers.dev/img?d=SlEXKdPIAdnp7JOFAGmDGoEJnZ2hZmXK3%2BAYLm9OL%2BJTdjDX%2B7kq3fqCRXw5%2BpH4ej8cNTc7UGlf4rfk2ONwp2E4lbdPzK936%2FUKH9TqcgMU3FfNQgZSBECzSzV%2BGEd3PXKTmMWXBhDu4qOb",
+      "type": "Fetch",
+      "status": 403,
+      "mime": "text/plain"
+    }
+  ],
+  "checkedAt": "2026-12-16T19:02:50.870Z"
+}

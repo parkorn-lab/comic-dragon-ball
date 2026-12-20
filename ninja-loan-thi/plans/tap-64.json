@@ -1,0 +1,24 @@
+{
+  "title": "Tập 64",
+  "url": "https://truyentuoitho.com/manga/ninja-loan-thi/tap-64/",
+  "id": "tap-64",
+  "sortKey": 64,
+  "numberLabel": "64",
+  "sourceOrder": 1,
+  "kind": "blocked-images",
+  "pageCount": 249,
+  "observedImages": [
+    {
+      "order": 1,
+      "url": "https://truyentuoitho.anooymi.workers.dev/img?d=c%2B8w3qooxmb44eWGTl3iGrFMg64JnaZTiA%2FIr1WbUgzJFtsiv3k65Ey1LEX%2F0j%2BXFPFZ745lrtqngJ%2BnO%2FCVbC49nnzWNhdLdznl4SFUB%2ByHda3YUGnTyB3k46Zu%2BL%2BJmRq3YdP3U6ymx1Ls"
+    }
+  ],
+  "blocked": {
+    "httpStatus": 403,
+    "error": "Ảnh HTTP 403 / net::ERR_HTTP_RESPONSE_CODE_FAILURE",
+    "firstPageTested": true,
+    "checkedAt": "2026-12-16T17:21:57.085Z"
+  },
+  "orderEvidence": "Số data-index liên tục trong #cc khi trang tự dựng, chỉ kiểm tra ảnh đầu vì máy chủ từ chối",
+  "collectedAt": "2026-12-16T17:21:57.085Z"
+}

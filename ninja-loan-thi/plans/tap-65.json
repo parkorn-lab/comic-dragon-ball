@@ -1,0 +1,24 @@
+{
+  "title": "Tập 65",
+  "url": "https://truyentuoitho.com/manga/ninja-loan-thi/tap-65/",
+  "id": "tap-65",
+  "sortKey": 65,
+  "numberLabel": "65",
+  "sourceOrder": 0,
+  "kind": "blocked-images",
+  "pageCount": 242,
+  "observedImages": [
+    {
+      "order": 1,
+      "url": "https://truyentuoitho.anooymi.workers.dev/img?d=jF3IcJIq8muIAwF%2B9G%2B2bpOSwlwZ%2F75cwNAebUjX8SiTs3Nv9RhSivjfG7Y78AKEEvMTGBAbdNeHKcfgk7hICkLkSIEYgytqjDKEJMf69fK%2F2TBPD%2Bws2OLm%2B%2FodvNKzq8EH88410rw5AIA3"
+    }
+  ],
+  "blocked": {
+    "httpStatus": 403,
+    "error": "Ảnh HTTP 403 / net::ERR_HTTP_RESPONSE_CODE_FAILURE",
+    "firstPageTested": true,
+    "checkedAt": "2026-12-16T17:21:58.061Z"
+  },
+  "orderEvidence": "Số data-index liên tục trong #cc khi trang tự dựng, chỉ kiểm tra ảnh đầu vì máy chủ từ chối",
+  "collectedAt": "2026-12-16T17:21:58.061Z"
+}

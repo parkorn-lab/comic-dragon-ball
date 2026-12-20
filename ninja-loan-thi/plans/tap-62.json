@@ -1,0 +1,24 @@
+{
+  "title": "Tập 62",
+  "url": "https://truyentuoitho.com/manga/ninja-loan-thi/tap-62/",
+  "id": "tap-62",
+  "sortKey": 62,
+  "numberLabel": "62",
+  "sourceOrder": 3,
+  "kind": "blocked-images",
+  "pageCount": 244,
+  "observedImages": [
+    {
+      "order": 1,
+      "url": "https://truyentuoitho.anooymi.workers.dev/img?d=c8l1S4OyarEaU4V69aghtRvfz%2FMGUA5xyup2W53eT9yQtxIq5BKZnOxOgf6RUvpqO%2FwQ4IQocMx026zuN1JMysN9A%2BlShYDrd6M%2BSv6RmEObemMyJhhf8NjSF9qY%2BTVTKYfSIhi7CKQ8xJDj"
+    }
+  ],
+  "blocked": {
+    "httpStatus": 403,
+    "error": "Ảnh HTTP 403 / net::ERR_HTTP_RESPONSE_CODE_FAILURE",
+    "firstPageTested": true,
+    "checkedAt": "2026-12-16T17:21:55.071Z"
+  },
+  "orderEvidence": "Số data-index liên tục trong #cc khi trang tự dựng, chỉ kiểm tra ảnh đầu vì máy chủ từ chối",
+  "collectedAt": "2026-12-16T17:21:55.071Z"
+}

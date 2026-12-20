@@ -1,0 +1,24 @@
+{
+  "title": "Tập 59",
+  "url": "https://truyentuoitho.com/manga/ninja-loan-thi/tap-59/",
+  "id": "tap-59",
+  "sortKey": 59,
+  "numberLabel": "59",
+  "sourceOrder": 6,
+  "kind": "blocked-images",
+  "pageCount": 243,
+  "observedImages": [
+    {
+      "order": 1,
+      "url": "https://truyentuoitho.anooymi.workers.dev/img?d=7W2DYz0dIn7MRAI1udyK2QN4uqzaibBFuhx0ycmP8GjuRT2AyJd7x2Us0oDvpbU%2Bg%2BWPQLbl%2BBxvle%2B0vMKr5MtFGHvT4zNu%2F5i5nU2ocMF513yL23czyxWDK6pYKnMeWwqfsjjL2XUkKiOf"
+    }
+  ],
+  "blocked": {
+    "httpStatus": 403,
+    "error": "Ảnh HTTP 403 / net::ERR_HTTP_RESPONSE_CODE_FAILURE",
+    "firstPageTested": true,
+    "checkedAt": "2026-12-16T17:21:50.267Z"
+  },
+  "orderEvidence": "Số data-index liên tục trong #cc khi trang tự dựng, chỉ kiểm tra ảnh đầu vì máy chủ từ chối",
+  "collectedAt": "2026-12-16T17:21:50.267Z"
+}

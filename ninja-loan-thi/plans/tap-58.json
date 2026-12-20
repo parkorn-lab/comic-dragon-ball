@@ -1,0 +1,24 @@
+{
+  "title": "Tập 58",
+  "url": "https://truyentuoitho.com/manga/ninja-loan-thi/tap-58/",
+  "id": "tap-58",
+  "sortKey": 58,
+  "numberLabel": "58",
+  "sourceOrder": 7,
+  "kind": "blocked-images",
+  "pageCount": 243,
+  "observedImages": [
+    {
+      "order": 1,
+      "url": "https://truyentuoitho.anooymi.workers.dev/img?d=xXh%2FQJBuxHe2GgY%2BzPd%2BJ90toPvyfhtkAX6X2%2FwvGsdbdt1KUMTqkehv7I4XoBIiiQqvlT8%2F%2BVCFipmxC8RHqsChGWTW0ul1ZlBBWTnJYAzSKSD8e9ih5uVigE%2BYZ3i1aWXwyGmZTka5RdvR"
+    }
+  ],
+  "blocked": {
+    "httpStatus": 403,
+    "error": "Ảnh HTTP 403 / net::ERR_HTTP_RESPONSE_CODE_FAILURE",
+    "firstPageTested": true,
+    "checkedAt": "2026-12-16T17:21:49.269Z"
+  },
+  "orderEvidence": "Số data-index liên tục trong #cc khi trang tự dựng, chỉ kiểm tra ảnh đầu vì máy chủ từ chối",
+  "collectedAt": "2026-12-16T17:21:49.269Z"
+}

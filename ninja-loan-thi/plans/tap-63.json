@@ -1,0 +1,24 @@
+{
+  "title": "Tập 63",
+  "url": "https://truyentuoitho.com/manga/ninja-loan-thi/tap-63/",
+  "id": "tap-63",
+  "sortKey": 63,
+  "numberLabel": "63",
+  "sourceOrder": 2,
+  "kind": "blocked-images",
+  "pageCount": 241,
+  "observedImages": [
+    {
+      "order": 1,
+      "url": "https://truyentuoitho.anooymi.workers.dev/img?d=e6x57MXS7sVIsZYeQeI6Txro9TtTsyPk56uH1VYnCBT1xQ1vNdmmgSOSK%2FPalAF7u6YsZVgzmHwW8V1YcOL02P1GBFTyqL3OVHd4bapWbULSUEU0pCwVKnf%2FMiVh8%2BX9%2F6d38h%2BNRpQze7Ci"
+    }
+  ],
+  "blocked": {
+    "httpStatus": 403,
+    "error": "Ảnh HTTP 403 / net::ERR_HTTP_RESPONSE_CODE_FAILURE",
+    "firstPageTested": true,
+    "checkedAt": "2026-12-16T17:21:56.082Z"
+  },
+  "orderEvidence": "Số data-index liên tục trong #cc khi trang tự dựng, chỉ kiểm tra ảnh đầu vì máy chủ từ chối",
+  "collectedAt": "2026-12-16T17:21:56.082Z"
+}

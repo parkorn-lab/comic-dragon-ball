@@ -1,0 +1,24 @@
+{
+  "title": "Tập 60",
+  "url": "https://truyentuoitho.com/manga/ninja-loan-thi/tap-60/",
+  "id": "tap-60",
+  "sortKey": 60,
+  "numberLabel": "60",
+  "sourceOrder": 5,
+  "kind": "blocked-images",
+  "pageCount": 244,
+  "observedImages": [
+    {
+      "order": 1,
+      "url": "https://truyentuoitho.anooymi.workers.dev/img?d=mcILvPL6IKu9vzFa26VWf%2F5fWF1nQnUAUrRtpLswwMIKM%2BmgKY4Q%2ByOm5A34Rn5NQKB2NgllDBM%2BpdQG8Prc1zE%2BQu6qv4zAKqTFOdPyzTHTrTzm24qmtNtt1lpoTUnomdkmhhMFQyDHSKYt"
+    }
+  ],
+  "blocked": {
+    "httpStatus": 403,
+    "error": "Ảnh HTTP 403 / net::ERR_HTTP_RESPONSE_CODE_FAILURE",
+    "firstPageTested": true,
+    "checkedAt": "2026-12-16T17:21:52.998Z"
+  },
+  "orderEvidence": "Số data-index liên tục trong #cc khi trang tự dựng, chỉ kiểm tra ảnh đầu vì máy chủ từ chối",
+  "collectedAt": "2026-12-16T17:21:52.998Z"
+}

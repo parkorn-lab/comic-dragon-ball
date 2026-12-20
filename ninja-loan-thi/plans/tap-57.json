@@ -1,0 +1,26 @@
+{
+  "title": "Tập 57",
+  "url": "https://truyentuoitho.com/manga/ninja-loan-thi/tap-57/",
+  "id": "tap-57",
+  "sortKey": 57,
+  "numberLabel": "57",
+  "sourceOrder": 8,
+  "kind": "blocked-images",
+  "pageCount": 242,
+  "observedImages": [
+    {
+      "order": 1,
+      "url": "https://truyentuoitho.anooymi.workers.dev/img?d=FTJTJcAa98oVZvWy1%2BSsTvPxejMK3LFsn8fQDXhoZpbSLCEUNuIBFyNzBc5zzCS%2F4FcqbRXXwY7DASZmQHqkvqO6tiyLrK3jcbC1yNfE6fBPBRTsr1PBraqMy70l9JPKxqv5enmEHkDfQN42"
+    }
+  ],
+  "blocked": {
+    "httpStatus": 403,
+    "error": "Ảnh HTTP 403 / net::ERR_HTTP_RESPONSE_CODE_FAILURE",
+    "firstPageTested": true,
+    "checkedAt": "2026-12-16T17:21:48.068Z",
+    "nativeBrowserConfirmed": true,
+    "nativeEvidence": "native-status-tap-57.json"
+  },
+  "orderEvidence": "Số data-index liên tục trong #cc khi trang tự dựng, chỉ kiểm tra ảnh đầu vì máy chủ từ chối",
+  "collectedAt": "2026-12-16T17:21:48.069Z"
+}

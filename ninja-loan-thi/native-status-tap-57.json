@@ -1,0 +1,49 @@
+{
+  "id": "tap-57",
+  "dom": {
+    "src": "https://truyentuoitho.anooymi.workers.dev/img?d=FTJTJcAa98oVZvWy1%2BSsTvPxejMK3LFsn8fQDXhoZpbSLCEUNuIBFyNzBc5zzCS%2F4FcqbRXXwY7DASZmQHqkvqO6tiyLrK3jcbC1yNfE6fBPBRTsr1PBraqMy70l9JPKxqv5enmEHkDfQN42",
+    "complete": true,
+    "width": 0,
+    "height": 0,
+    "images": 239
+  },
+  "requestCount": 32,
+  "firstRequests": [
+    {
+      "requestId": "265859.215",
+      "url": "https://truyentuoitho.anooymi.workers.dev/img?d=FTJTJcAa98oVZvWy1%2BSsTvPxejMK3LFsn8fQDXhoZpbSLCEUNuIBFyNzBc5zzCS%2F4FcqbRXXwY7DASZmQHqkvqO6tiyLrK3jcbC1yNfE6fBPBRTsr1PBraqMy70l9JPKxqv5enmEHkDfQN42",
+      "type": "Image",
+      "status": 403,
+      "mime": "text/plain"
+    },
+    {
+      "requestId": "265859.216",
+      "url": "https://truyentuoitho.anooymi.workers.dev/img?d=ayl%2B6nb3bhFJrR4UJsgPYdOLqyiix134DaN08aYy%2Brbw22L0gp2T1BbcO9hsJQ%2BgZSNjOsiLITo%2BY5m7rBzvnPVvNfKfN9hxzjmCpAr6IARS0TbekRJHzKpRI5Gn6HJSHM4eigFCWKc7gBTZ",
+      "type": "Image",
+      "status": 403,
+      "mime": "text/plain"
+    },
+    {
+      "requestId": "265859.217",
+      "url": "https://truyentuoitho.anooymi.workers.dev/img?d=HgjczQpJ17Tje9QmXZMeg1a0lm7JKJHxd9u%2BetRFz890vymCUSfBlb1q9mEAAu3N8jImNvaKhk5tINVed8u4nXwgH8YQadbHdA0pX8A0g4ifnosaaNSSp7F8Sq8RR8IjEVmWWt8qwhLH575n",
+      "type": "Image",
+      "status": 403,
+      "mime": "text/plain"
+    },
+    {
+      "requestId": "265859.218",
+      "url": "https://truyentuoitho.anooymi.workers.dev/img?d=6QVfQHT5GOi6nXnn8otFbvIIrJ8khsIXstf86wLjXTPhRWqyAIUtE8Tg5JGkaSq6iwZzy042Zds%2BGPClmc4vLcjXQrSQK34%2BHZXA4jt%2Bx9UxtVO3xUULfR5Uj1J8wL2hyod1UXlw2KbKqRY7",
+      "type": "Image",
+      "status": 403,
+      "mime": "text/plain"
+    },
+    {
+      "requestId": "265859.219",
+      "url": "https://truyentuoitho.anooymi.workers.dev/img?d=VfAyeOpty%2BzA2WtLzX0RMBrgwUoEXecJz%2FCnRbV56elFOTETNeQUubqAjSrnlv%2BUui5gPY%2B2FTlkaawUEcLzWynizpE6Cf6JhmOpYgn50YycT7o02FHi2XVIJxjReJ57of9i2PYYVJeYZraD",
+      "type": "Image",
+      "status": 403,
+      "mime": "text/plain"
+    }
+  ],
+  "checkedAt": "2026-12-16T19:03:00.137Z"
+}
