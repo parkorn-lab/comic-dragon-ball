@@ -1,0 +1,411 @@
+{
+  "chapters": 40,
+  "pages": 4860,
+  "failed": 0,
+  "withWarnings": 0,
+  "methods": [
+    "original-jpeg"
+  ],
+  "reports": [
+    {
+      "chapter": 1,
+      "pageCount": 121,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1347,
+      "maxPixels": 2863722
+    },
+    {
+      "chapter": 2,
+      "pageCount": 121,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1347,
+      "maxPixels": 2863722
+    },
+    {
+      "chapter": 3,
+      "pageCount": 121,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1347,
+      "maxPixels": 2863722
+    },
+    {
+      "chapter": 4,
+      "pageCount": 121,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1347,
+      "maxPixels": 2863722
+    },
+    {
+      "chapter": 5,
+      "pageCount": 121,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1347,
+      "maxPixels": 2863722
+    },
+    {
+      "chapter": 6,
+      "pageCount": 121,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1347,
+      "maxPixels": 2863722
+    },
+    {
+      "chapter": 7,
+      "pageCount": 121,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1347,
+      "maxPixels": 2863722
+    },
+    {
+      "chapter": 8,
+      "pageCount": 122,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1347,
+      "maxPixels": 2863722
+    },
+    {
+      "chapter": 9,
+      "pageCount": 122,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1347,
+      "maxPixels": 2863722
+    },
+    {
+      "chapter": 10,
+      "pageCount": 122,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1347,
+      "maxPixels": 2863722
+    },
+    {
+      "chapter": 11,
+      "pageCount": 119,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1417,
+      "maxPixels": 3012542
+    },
+    {
+      "chapter": 12,
+      "pageCount": 119,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1347,
+      "maxPixels": 2863722
+    },
+    {
+      "chapter": 13,
+      "pageCount": 121,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1347,
+      "maxPixels": 2863722
+    },
+    {
+      "chapter": 14,
+      "pageCount": 126,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1347,
+      "maxPixels": 2863722
+    },
+    {
+      "chapter": 15,
+      "pageCount": 121,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1347,
+      "maxPixels": 2863722
+    },
+    {
+      "chapter": 16,
+      "pageCount": 122,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1347,
+      "maxPixels": 2863722
+    },
+    {
+      "chapter": 17,
+      "pageCount": 122,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1347,
+      "maxPixels": 2863722
+    },
+    {
+      "chapter": 18,
+      "pageCount": 122,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1347,
+      "maxPixels": 2863722
+    },
+    {
+      "chapter": 19,
+      "pageCount": 122,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1347,
+      "maxPixels": 2863722
+    },
+    {
+      "chapter": 20,
+      "pageCount": 122,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1347,
+      "maxPixels": 2863722
+    },
+    {
+      "chapter": 21,
+      "pageCount": 122,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1347,
+      "maxPixels": 2863722
+    },
+    {
+      "chapter": 22,
+      "pageCount": 122,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1347,
+      "maxPixels": 2863722
+    },
+    {
+      "chapter": 23,
+      "pageCount": 122,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1347,
+      "maxPixels": 2863722
+    },
+    {
+      "chapter": 24,
+      "pageCount": 121,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1733,
+      "maxPixels": 4640974
+    },
+    {
+      "chapter": 25,
+      "pageCount": 122,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1347,
+      "maxPixels": 2863722
+    },
+    {
+      "chapter": 26,
+      "pageCount": 121,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1347,
+      "maxPixels": 2863722
+    },
+    {
+      "chapter": 27,
+      "pageCount": 121,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1733,
+      "maxPixels": 4640974
+    },
+    {
+      "chapter": 28,
+      "pageCount": 122,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1347,
+      "maxPixels": 2863722
+    },
+    {
+      "chapter": 29,
+      "pageCount": 122,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1347,
+      "maxPixels": 2863722
+    },
+    {
+      "chapter": 30,
+      "pageCount": 122,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1347,
+      "maxPixels": 2863722
+    },
+    {
+      "chapter": 31,
+      "pageCount": 122,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1347,
+      "maxPixels": 2863722
+    },
+    {
+      "chapter": 32,
+      "pageCount": 122,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1347,
+      "maxPixels": 2863722
+    },
+    {
+      "chapter": 33,
+      "pageCount": 122,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1347,
+      "maxPixels": 2863722
+    },
+    {
+      "chapter": 34,
+      "pageCount": 122,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1347,
+      "maxPixels": 2863722
+    },
+    {
+      "chapter": 35,
+      "pageCount": 121,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1733,
+      "maxPixels": 4640974
+    },
+    {
+      "chapter": 36,
+      "pageCount": 121,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1733,
+      "maxPixels": 4640974
+    },
+    {
+      "chapter": 37,
+      "pageCount": 119,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1733,
+      "maxPixels": 4640974
+    },
+    {
+      "chapter": 38,
+      "pageCount": 121,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1733,
+      "maxPixels": 4640974
+    },
+    {
+      "chapter": 39,
+      "pageCount": 121,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 2165,
+      "maxPixels": 7244090
+    },
+    {
+      "chapter": 40,
+      "pageCount": 123,
+      "method": "original-jpeg",
+      "status": "pending",
+      "errors": [],
+      "warnings": [],
+      "maxWidth": 1733,
+      "maxPixels": 4640974
+    }
+  ]
+}

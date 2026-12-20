@@ -1,0 +1,313 @@
+{
+  "error": "Command failed: pdftoppm -png -r 144 /mnt/TOSHIBA-DATA3/projects/comic-vuuf/packages/content-db/.local/downloads/truyentuoitho/4035/tap-39/original.pdf /mnt/TOSHIBA-DATA3/projects/comic-vuuf/packages/content-db/.local/downloads/truyentuoitho/4035/tap-39/.extract-d3b8e6c8134a/page\n",
+  "completed": [
+    {
+      "id": "tap-1",
+      "title": "Tập 1",
+      "pages": 121,
+      "bytes": 28668296,
+      "pdfBytes": 28730488,
+      "extraction": "original-jpeg"
+    },
+    {
+      "id": "tap-2",
+      "title": "Tập 2",
+      "pages": 121,
+      "bytes": 15839340,
+      "pdfBytes": 15901514,
+      "extraction": "original-jpeg"
+    },
+    {
+      "id": "tap-3",
+      "title": "Tập 3",
+      "pages": 121,
+      "bytes": 15759458,
+      "pdfBytes": 15821628,
+      "extraction": "original-jpeg"
+    },
+    {
+      "id": "tap-4",
+      "title": "Tập 4",
+      "pages": 121,
+      "bytes": 16925420,
+      "pdfBytes": 16987594,
+      "extraction": "original-jpeg"
+    },
+    {
+      "id": "tap-5",
+      "title": "Tập 5",
+      "pages": 121,
+      "bytes": 17161141,
+      "pdfBytes": 17223314,
+      "extraction": "original-jpeg"
+    },
+    {
+      "id": "tap-6",
+      "title": "Tập 6",
+      "pages": 121,
+      "bytes": 17255240,
+      "pdfBytes": 17317415,
+      "extraction": "original-jpeg"
+    },
+    {
+      "id": "tap-7",
+      "title": "Tập 7",
+      "pages": 121,
+      "bytes": 47336667,
+      "pdfBytes": 47399219,
+      "extraction": "original-jpeg"
+    },
+    {
+      "id": "tap-8",
+      "title": "Tập 8",
+      "pages": 122,
+      "bytes": 16832441,
+      "pdfBytes": 16895092,
+      "extraction": "original-jpeg"
+    },
+    {
+      "id": "tap-9",
+      "title": "Tập 9",
+      "pages": 122,
+      "bytes": 17830161,
+      "pdfBytes": 17892815,
+      "extraction": "original-jpeg"
+    },
+    {
+      "id": "tap-10",
+      "title": "Tập 10",
+      "pages": 122,
+      "bytes": 17853269,
+      "pdfBytes": 17915922,
+      "extraction": "original-jpeg"
+    },
+    {
+      "id": "tap-11",
+      "title": "Tập 11",
+      "pages": 119,
+      "bytes": 42265214,
+      "pdfBytes": 42326831,
+      "extraction": "original-jpeg"
+    },
+    {
+      "id": "tap-12",
+      "title": "Tập 12",
+      "pages": 119,
+      "bytes": 16932376,
+      "pdfBytes": 16993504,
+      "extraction": "original-jpeg"
+    },
+    {
+      "id": "tap-13",
+      "title": "Tập 13",
+      "pages": 121,
+      "bytes": 42607696,
+      "pdfBytes": 42670248,
+      "extraction": "original-jpeg"
+    },
+    {
+      "id": "tap-14",
+      "title": "Tập 14",
+      "pages": 126,
+      "bytes": 45277157,
+      "pdfBytes": 45342113,
+      "extraction": "original-jpeg"
+    },
+    {
+      "id": "tap-15",
+      "title": "Tập 15",
+      "pages": 121,
+      "bytes": 43337406,
+      "pdfBytes": 43399958,
+      "extraction": "original-jpeg"
+    },
+    {
+      "id": "tap-16",
+      "title": "Tập 16",
+      "pages": 122,
+      "bytes": 43516276,
+      "pdfBytes": 43579308,
+      "extraction": "original-jpeg"
+    },
+    {
+      "id": "tap-17",
+      "title": "Tập 17",
+      "pages": 122,
+      "bytes": 17891361,
+      "pdfBytes": 17954019,
+      "extraction": "original-jpeg"
+    },
+    {
+      "id": "tap-18",
+      "title": "Tập 18",
+      "pages": 122,
+      "bytes": 44425293,
+      "pdfBytes": 44488325,
+      "extraction": "original-jpeg"
+    },
+    {
+      "id": "tap-19",
+      "title": "Tập 19",
+      "pages": 122,
+      "bytes": 43505909,
+      "pdfBytes": 43568941,
+      "extraction": "original-jpeg"
+    },
+    {
+      "id": "tap-20",
+      "title": "Tập 20",
+      "pages": 122,
+      "bytes": 46109280,
+      "pdfBytes": 46172312,
+      "extraction": "original-jpeg"
+    },
+    {
+      "id": "tap-21",
+      "title": "Tập 21",
+      "pages": 122,
+      "bytes": 44080248,
+      "pdfBytes": 44143280,
+      "extraction": "original-jpeg"
+    },
+    {
+      "id": "tap-22",
+      "title": "Tập 22",
+      "pages": 122,
+      "bytes": 45122893,
+      "pdfBytes": 45185925,
+      "extraction": "original-jpeg"
+    },
+    {
+      "id": "tap-23",
+      "title": "Tập 23",
+      "pages": 122,
+      "bytes": 45572538,
+      "pdfBytes": 45635570,
+      "extraction": "original-jpeg"
+    },
+    {
+      "id": "tap-24",
+      "title": "Tập 24",
+      "pages": 121,
+      "bytes": 67194916,
+      "pdfBytes": 67257588,
+      "extraction": "original-jpeg"
+    },
+    {
+      "id": "tap-25",
+      "title": "Tập 25",
+      "pages": 122,
+      "bytes": 44084692,
+      "pdfBytes": 44147724,
+      "extraction": "original-jpeg"
+    },
+    {
+      "id": "tap-26",
+      "title": "Tập 26",
+      "pages": 121,
+      "bytes": 42824066,
+      "pdfBytes": 42886618,
+      "extraction": "original-jpeg"
+    },
+    {
+      "id": "tap-27",
+      "title": "Tập 27",
+      "pages": 121,
+      "bytes": 69188993,
+      "pdfBytes": 69251665,
+      "extraction": "original-jpeg"
+    },
+    {
+      "id": "tap-28",
+      "title": "Tập 28",
+      "pages": 122,
+      "bytes": 41474468,
+      "pdfBytes": 41537500,
+      "extraction": "original-jpeg"
+    },
+    {
+      "id": "tap-29",
+      "title": "Tập 29",
+      "pages": 122,
+      "bytes": 45923637,
+      "pdfBytes": 45986669,
+      "extraction": "original-jpeg"
+    },
+    {
+      "id": "tap-30",
+      "title": "Tập 30",
+      "pages": 122,
+      "bytes": 44048351,
+      "pdfBytes": 44111383,
+      "extraction": "original-jpeg"
+    },
+    {
+      "id": "tap-31",
+      "title": "Tập 31",
+      "pages": 122,
+      "bytes": 45719529,
+      "pdfBytes": 45782561,
+      "extraction": "original-jpeg"
+    },
+    {
+      "id": "tap-32",
+      "title": "Tập 32",
+      "pages": 122,
+      "bytes": 47148672,
+      "pdfBytes": 47211704,
+      "extraction": "original-jpeg"
+    },
+    {
+      "id": "tap-33",
+      "title": "Tập 33",
+      "pages": 122,
+      "bytes": 48221409,
+      "pdfBytes": 48284441,
+      "extraction": "original-jpeg"
+    },
+    {
+      "id": "tap-34",
+      "title": "Tập 34",
+      "pages": 122,
+      "bytes": 47798129,
+      "pdfBytes": 47861161,
+      "extraction": "original-jpeg"
+    },
+    {
+      "id": "tap-35",
+      "title": "Tập 35",
+      "pages": 121,
+      "bytes": 70649049,
+      "pdfBytes": 70711721,
+      "extraction": "original-jpeg"
+    },
+    {
+      "id": "tap-36",
+      "title": "Tập 36",
+      "pages": 121,
+      "bytes": 73979775,
+      "pdfBytes": 74042447,
+      "extraction": "original-jpeg"
+    },
+    {
+      "id": "tap-37",
+      "title": "Tập 37",
+      "pages": 119,
+      "bytes": 69111767,
+      "pdfBytes": 69173384,
+      "extraction": "original-jpeg"
+    },
+    {
+      "id": "tap-38",
+      "title": "Tập 38",
+      "pages": 121,
+      "bytes": 72233218,
+      "pdfBytes": 72295890,
+      "extraction": "original-jpeg"
+    }
+  ],
+  "at": "2026-12-16T16:16:43.375Z",
+  "resolved": true,
+  "resolution": "Tiếp tục từ checkpoint, quy đổi kích thước PDF theo PPI và giữ JPEG gốc; đủ 40 tập.",
+  "resolvedAt": "2026-12-16T16:21:27.689775+00:00"
+}
