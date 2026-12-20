@@ -1,0 +1,939 @@
+{
+  "seriesId": "truyentuoitho-3490",
+  "title": "Dấu ấn rồng thiêng 2",
+  "sourceUrl": "https://truyentuoitho.com/manga/dau-an-rong-thieng-2/",
+  "complete": true,
+  "chapterCount": 36,
+  "expectedChapters": 36,
+  "dbChapterCount": 36,
+  "pageCount": 4402,
+  "totalBytes": 1920348636,
+  "pdfBytes": 52034206,
+  "chapters": [
+    {
+      "id": "tap-1",
+      "title": "Tập 1",
+      "pageCount": 120,
+      "totalBytes": 114472298,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-3490-tap-1",
+          "revision": 1,
+          "title": "Tập 1",
+          "numberLabel": "1",
+          "sortKey": 1,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 120,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 120,
+            "totalBytes": 114472298
+          }
+        }
+      ],
+      "pdf": null
+    },
+    {
+      "id": "tap-2",
+      "title": "Tập 2",
+      "pageCount": 124,
+      "totalBytes": 113307029,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-3490-tap-2",
+          "revision": 1,
+          "title": "Tập 2",
+          "numberLabel": "2",
+          "sortKey": 2,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 124,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 124,
+            "totalBytes": 113307029
+          }
+        }
+      ],
+      "pdf": null
+    },
+    {
+      "id": "tap-3",
+      "title": "Tập 3",
+      "pageCount": 124,
+      "totalBytes": 14316229,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-3490-tap-3",
+          "revision": 1,
+          "title": "Tập 3",
+          "numberLabel": "3",
+          "sortKey": 3,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 124,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 124,
+            "totalBytes": 14316229
+          }
+        }
+      ],
+      "pdf": null
+    },
+    {
+      "id": "tap-4",
+      "title": "Tập 4",
+      "pageCount": 124,
+      "totalBytes": 14810569,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-3490-tap-4",
+          "revision": 1,
+          "title": "Tập 4",
+          "numberLabel": "4",
+          "sortKey": 4,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 124,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 124,
+            "totalBytes": 14810569
+          }
+        }
+      ],
+      "pdf": null
+    },
+    {
+      "id": "tap-5",
+      "title": "Tập 5",
+      "pageCount": 116,
+      "totalBytes": 107164901,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-3490-tap-5",
+          "revision": 1,
+          "title": "Tập 5",
+          "numberLabel": "5",
+          "sortKey": 5,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 116,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 116,
+            "totalBytes": 107164901
+          }
+        }
+      ],
+      "pdf": null
+    },
+    {
+      "id": "tap-6",
+      "title": "Tập 6",
+      "pageCount": 120,
+      "totalBytes": 104200764,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-3490-tap-6",
+          "revision": 1,
+          "title": "Tập 6",
+          "numberLabel": "6",
+          "sortKey": 6,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 120,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 120,
+            "totalBytes": 104200764
+          }
+        }
+      ],
+      "pdf": null
+    },
+    {
+      "id": "tap-7",
+      "title": "Tập 7",
+      "pageCount": 120,
+      "totalBytes": 14688763,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-3490-tap-7",
+          "revision": 1,
+          "title": "Tập 7",
+          "numberLabel": "7",
+          "sortKey": 7,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 120,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 120,
+            "totalBytes": 14688763
+          }
+        }
+      ],
+      "pdf": null
+    },
+    {
+      "id": "tap-8",
+      "title": "Tập 8",
+      "pageCount": 113,
+      "totalBytes": 84219131,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-3490-tap-8",
+          "revision": 1,
+          "title": "Tập 8",
+          "numberLabel": "8",
+          "sortKey": 8,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 113,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [
+              "Trang 112: rộng 4938px, nặng cho thiết bị yếu.",
+              "Trang 113: rộng 4938px, nặng cho thiết bị yếu.",
+              "Chương có 3 độ rộng khác nhau; kiểm tra trang lẫn từ nguồn khác."
+            ],
+            "pageCount": 113,
+            "totalBytes": 84219131
+          }
+        }
+      ],
+      "pdf": null
+    },
+    {
+      "id": "tap-9",
+      "title": "Tập 9",
+      "pageCount": 120,
+      "totalBytes": 26115375,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-3490-tap-9",
+          "revision": 1,
+          "title": "Tập 9",
+          "numberLabel": "9",
+          "sortKey": 9,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 120,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 120,
+            "totalBytes": 26115375
+          }
+        }
+      ],
+      "pdf": null
+    },
+    {
+      "id": "tap-10",
+      "title": "Tập 10",
+      "pageCount": 116,
+      "totalBytes": 18824094,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-3490-tap-10",
+          "revision": 1,
+          "title": "Tập 10",
+          "numberLabel": "10",
+          "sortKey": 10,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 116,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [
+              "Chương có 7 độ rộng khác nhau; kiểm tra trang lẫn từ nguồn khác."
+            ],
+            "pageCount": 116,
+            "totalBytes": 18824094
+          }
+        }
+      ],
+      "pdf": null
+    },
+    {
+      "id": "tap-11",
+      "title": "Tập 11",
+      "pageCount": 114,
+      "totalBytes": 13716208,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-3490-tap-11",
+          "revision": 1,
+          "title": "Tập 11",
+          "numberLabel": "11",
+          "sortKey": 11,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 114,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 114,
+            "totalBytes": 13716208
+          }
+        }
+      ],
+      "pdf": null
+    },
+    {
+      "id": "tap-12",
+      "title": "Tập 12",
+      "pageCount": 120,
+      "totalBytes": 13773818,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-3490-tap-12",
+          "revision": 1,
+          "title": "Tập 12",
+          "numberLabel": "12",
+          "sortKey": 12,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 120,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 120,
+            "totalBytes": 13773818
+          }
+        }
+      ],
+      "pdf": null
+    },
+    {
+      "id": "tap-13",
+      "title": "Tập 13",
+      "pageCount": 120,
+      "totalBytes": 14874185,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-3490-tap-13",
+          "revision": 1,
+          "title": "Tập 13",
+          "numberLabel": "13",
+          "sortKey": 13,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 120,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 120,
+            "totalBytes": 14874185
+          }
+        }
+      ],
+      "pdf": null
+    },
+    {
+      "id": "tap-14",
+      "title": "Tập 14",
+      "pageCount": 120,
+      "totalBytes": 15249938,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-3490-tap-14",
+          "revision": 1,
+          "title": "Tập 14",
+          "numberLabel": "14",
+          "sortKey": 14,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 120,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 120,
+            "totalBytes": 15249938
+          }
+        }
+      ],
+      "pdf": null
+    },
+    {
+      "id": "tap-15",
+      "title": "Tập 15",
+      "pageCount": 120,
+      "totalBytes": 14925588,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-3490-tap-15",
+          "revision": 1,
+          "title": "Tập 15",
+          "numberLabel": "15",
+          "sortKey": 15,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 120,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [
+              "Chương có 7 độ rộng khác nhau; kiểm tra trang lẫn từ nguồn khác."
+            ],
+            "pageCount": 120,
+            "totalBytes": 14925588
+          }
+        }
+      ],
+      "pdf": null
+    },
+    {
+      "id": "tap-16",
+      "title": "Tập 16",
+      "pageCount": 120,
+      "totalBytes": 14595536,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-3490-tap-16",
+          "revision": 1,
+          "title": "Tập 16",
+          "numberLabel": "16",
+          "sortKey": 16,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 120,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 120,
+            "totalBytes": 14595536
+          }
+        }
+      ],
+      "pdf": null
+    },
+    {
+      "id": "tap-17",
+      "title": "Tập 17",
+      "pageCount": 120,
+      "totalBytes": 13964706,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-3490-tap-17",
+          "revision": 1,
+          "title": "Tập 17",
+          "numberLabel": "17",
+          "sortKey": 17,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 120,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 120,
+            "totalBytes": 13964706
+          }
+        }
+      ],
+      "pdf": null
+    },
+    {
+      "id": "tap-18",
+      "title": "Tập 18",
+      "pageCount": 120,
+      "totalBytes": 13490662,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-3490-tap-18",
+          "revision": 1,
+          "title": "Tập 18",
+          "numberLabel": "18",
+          "sortKey": 18,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 120,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 120,
+            "totalBytes": 13490662
+          }
+        }
+      ],
+      "pdf": null
+    },
+    {
+      "id": "tap-19",
+      "title": "Tập 19",
+      "pageCount": 120,
+      "totalBytes": 106029222,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-3490-tap-19",
+          "revision": 1,
+          "title": "Tập 19",
+          "numberLabel": "19",
+          "sortKey": 19,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 120,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 120,
+            "totalBytes": 106029222
+          }
+        }
+      ],
+      "pdf": null
+    },
+    {
+      "id": "tap-20",
+      "title": "Tập 20",
+      "pageCount": 120,
+      "totalBytes": 15874314,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-3490-tap-20",
+          "revision": 1,
+          "title": "Tập 20",
+          "numberLabel": "20",
+          "sortKey": 20,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 120,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [
+              "Chương có 3 độ rộng khác nhau; kiểm tra trang lẫn từ nguồn khác."
+            ],
+            "pageCount": 120,
+            "totalBytes": 15874314
+          }
+        }
+      ],
+      "pdf": null
+    },
+    {
+      "id": "tap-21",
+      "title": "Tập 21",
+      "pageCount": 118,
+      "totalBytes": 323810945,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-3490-tap-21",
+          "revision": 1,
+          "title": "Tập 21",
+          "numberLabel": "21",
+          "sortKey": 21,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 118,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 118,
+            "totalBytes": 323810945
+          }
+        }
+      ],
+      "pdf": null
+    },
+    {
+      "id": "tap-22",
+      "title": "Tập 22",
+      "pageCount": 118,
+      "totalBytes": 15072302,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-3490-tap-22",
+          "revision": 1,
+          "title": "Tập 22",
+          "numberLabel": "22",
+          "sortKey": 22,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 118,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [
+              "Chương có 3 độ rộng khác nhau; kiểm tra trang lẫn từ nguồn khác."
+            ],
+            "pageCount": 118,
+            "totalBytes": 15072302
+          }
+        }
+      ],
+      "pdf": null
+    },
+    {
+      "id": "tap-23",
+      "title": "Tập 23",
+      "pageCount": 120,
+      "totalBytes": 12428840,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-3490-tap-23",
+          "revision": 1,
+          "title": "Tập 23",
+          "numberLabel": "23",
+          "sortKey": 23,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 120,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 120,
+            "totalBytes": 12428840
+          }
+        }
+      ],
+      "pdf": null
+    },
+    {
+      "id": "tap-24",
+      "title": "Tập 24",
+      "pageCount": 122,
+      "totalBytes": 16053962,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-3490-tap-24",
+          "revision": 1,
+          "title": "Tập 24",
+          "numberLabel": "24",
+          "sortKey": 24,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 122,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 122,
+            "totalBytes": 16053962
+          }
+        }
+      ],
+      "pdf": null
+    },
+    {
+      "id": "tap-25",
+      "title": "Tập 25",
+      "pageCount": 120,
+      "totalBytes": 15509033,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-3490-tap-25",
+          "revision": 1,
+          "title": "Tập 25",
+          "numberLabel": "25",
+          "sortKey": 25,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 120,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 120,
+            "totalBytes": 15509033
+          }
+        }
+      ],
+      "pdf": null
+    },
+    {
+      "id": "tap-26",
+      "title": "Tập 26",
+      "pageCount": 120,
+      "totalBytes": 124098077,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-3490-tap-26",
+          "revision": 1,
+          "title": "Tập 26",
+          "numberLabel": "26",
+          "sortKey": 26,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 120,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 120,
+            "totalBytes": 124098077
+          }
+        }
+      ],
+      "pdf": null
+    },
+    {
+      "id": "tap-27",
+      "title": "Tập 27",
+      "pageCount": 120,
+      "totalBytes": 105540414,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-3490-tap-27",
+          "revision": 1,
+          "title": "Tập 27",
+          "numberLabel": "27",
+          "sortKey": 27,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 120,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 120,
+            "totalBytes": 105540414
+          }
+        }
+      ],
+      "pdf": null
+    },
+    {
+      "id": "tap-28",
+      "title": "Tập 28",
+      "pageCount": 120,
+      "totalBytes": 100062541,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-3490-tap-28",
+          "revision": 1,
+          "title": "Tập 28",
+          "numberLabel": "28",
+          "sortKey": 28,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 120,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 120,
+            "totalBytes": 100062541
+          }
+        }
+      ],
+      "pdf": null
+    },
+    {
+      "id": "tap-29",
+      "title": "Tập 29",
+      "pageCount": 120,
+      "totalBytes": 14214639,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-3490-tap-29",
+          "revision": 1,
+          "title": "Tập 29",
+          "numberLabel": "29",
+          "sortKey": 29,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 120,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 120,
+            "totalBytes": 14214639
+          }
+        }
+      ],
+      "pdf": null
+    },
+    {
+      "id": "tap-30",
+      "title": "Tập 30",
+      "pageCount": 120,
+      "totalBytes": 115455213,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-3490-tap-30",
+          "revision": 1,
+          "title": "Tập 30",
+          "numberLabel": "30",
+          "sortKey": 30,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 120,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 120,
+            "totalBytes": 115455213
+          }
+        }
+      ],
+      "pdf": null
+    },
+    {
+      "id": "tap-31",
+      "title": "Tập 31",
+      "pageCount": 120,
+      "totalBytes": 15214435,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-3490-tap-31",
+          "revision": 1,
+          "title": "Tập 31",
+          "numberLabel": "31",
+          "sortKey": 31,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 120,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 120,
+            "totalBytes": 15214435
+          }
+        }
+      ],
+      "pdf": null
+    },
+    {
+      "id": "tap-32",
+      "title": "Tập 32",
+      "pageCount": 120,
+      "totalBytes": 15858182,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-3490-tap-32",
+          "revision": 1,
+          "title": "Tập 32",
+          "numberLabel": "32",
+          "sortKey": 32,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 120,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 120,
+            "totalBytes": 15858182
+          }
+        }
+      ],
+      "pdf": null
+    },
+    {
+      "id": "tap-33",
+      "title": "Tập 33",
+      "pageCount": 120,
+      "totalBytes": 18130124,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-3490-tap-33",
+          "revision": 1,
+          "title": "Tập 33",
+          "numberLabel": "33",
+          "sortKey": 33,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 120,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 120,
+            "totalBytes": 18130124
+          }
+        }
+      ],
+      "pdf": null
+    },
+    {
+      "id": "tap-34",
+      "title": "Tập 34",
+      "pageCount": 116,
+      "totalBytes": 113107343,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-3490-tap-34",
+          "revision": 1,
+          "title": "Tập 34",
+          "numberLabel": "34",
+          "sortKey": 34,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 116,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 116,
+            "totalBytes": 113107343
+          }
+        }
+      ],
+      "pdf": null
+    },
+    {
+      "id": "tap-35",
+      "title": "Tập 35",
+      "pageCount": 120,
+      "totalBytes": 15251817,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-3490-tap-35",
+          "revision": 1,
+          "title": "Tập 35",
+          "numberLabel": "35",
+          "sortKey": 35,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 120,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [],
+            "pageCount": 120,
+            "totalBytes": 15251817
+          }
+        }
+      ],
+      "pdf": null
+    },
+    {
+      "id": "z-phan-ket-kim-dong-cat-bo",
+      "title": "Z - Phần kết Kim đồng cắt bỏ",
+      "pageCount": 217,
+      "totalBytes": 51927439,
+      "dbParts": [
+        {
+          "chapterId": "truyentuoitho-3490-z-phan-ket-kim-dong-cat-bo",
+          "revision": 1,
+          "title": "Z - Phần kết Kim đồng cắt bỏ",
+          "numberLabel": null,
+          "sortKey": 36,
+          "sourcePageStart": 1,
+          "sourcePageEnd": 217,
+          "qa": {
+            "status": "pending",
+            "errors": [],
+            "warnings": [
+              "Chương có 5 độ rộng khác nhau; kiểm tra trang lẫn từ nguồn khác.",
+              "7 trang trùng nội dung với trang khác."
+            ],
+            "pageCount": 217,
+            "totalBytes": 51927439
+          }
+        }
+      ],
+      "pdf": {
+        "file": "original.pdf",
+        "bytes": 52034206,
+        "sha256": "107aeafdf67381b4538758872f4d0eb4a40366076acef8e11bbf824ef6d5c215"
+      }
+    }
+  ],
+  "updatedAt": "2026-12-16T17:37:35.938Z",
+  "allAvailableDownloaded": true,
+  "metadataChapterCount": 36,
+  "blockedChapterCount": 0,
+  "blockedChapters": [],
+  "finalizedAt": "2026-12-16T18:58:41.968Z"
+}

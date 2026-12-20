@@ -1,0 +1,14 @@
+{
+  "order": 1,
+  "file": "cover.jpg",
+  "sourceUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj9iXcdd0oz1TmmBzYu3ReWzs-AocF0Br8GSYOdEqzlJa3OAN3F9Fl3nck8R6j97ee2OjxCHaxqKtpZddz8SY0dxATBznjDU43yFXqzXpwdyBqHt08-lsFLM7mSdyrTOHoeifZUXJEaPHaAnICppJe_4KEq0bhyphenhyphentkfQ3LFWcWW8iJKzIQ-hvcyRcTml94k/s0/Binder1_Page_001.jpg",
+  "sha256": "2f81aa0fca35bd86745d881a8fdda82e81496471d8bc6ac7011641bc951869a6",
+  "bytes": 525395,
+  "mime": "image/jpeg",
+  "width": 2835,
+  "height": 4252,
+  "method": "chrome-network",
+  "assetKey": "pages/2f81aa0fca35bd86745d881a8fdda82e81496471d8bc6ac7011641bc951869a6.jpg",
+  "kind": "first-page-cover",
+  "sourcePage": "tap-1/001.jpg"
+}

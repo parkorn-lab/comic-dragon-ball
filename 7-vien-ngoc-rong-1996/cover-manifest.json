@@ -1,0 +1,14 @@
+{
+  "order": 1,
+  "file": "cover.webp",
+  "sourceUrl": "https://img.truyentuoitho.com/7vnr/7VNR-T01/00000.webp",
+  "sha256": "c05410f9ff738792c1bcfcae8f70d8902c07c2831ef0e42e1c571cc9bb19e27d",
+  "bytes": 219668,
+  "mime": "image/webp",
+  "width": 1200,
+  "height": 1600,
+  "method": "chrome-network",
+  "assetKey": "pages/c05410f9ff738792c1bcfcae8f70d8902c07c2831ef0e42e1c571cc9bb19e27d.webp",
+  "kind": "first-page-cover",
+  "sourcePage": "tap-1/001.webp"
+}
